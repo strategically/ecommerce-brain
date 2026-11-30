@@ -27,3 +27,8 @@ _Facts only, each with source and date. Calls cover 2026-06-10 to 2026-11-06 (10
 - Site publishing: content as MDX in Git; Pages CMS replaced Keystatic from 2026-08-14 (calls 2026-06-10, 2026-08-13). Hosting runs on Railway (call 2026-10-22).
 - Tools named: Ahrefs, Search Console, Attio, Dench, Claude, Pages CMS (calls 2026-06-26, 2026-09-24, 2026-08-13).
 - A conference presence is planned for January with the sister company (call 2026-09-24).
+
+- Marketing ownership unresolved after James Hickson left the company; December outreach switched off; no sales representative, hiring may start January 2027 (call 2026-11-27).
+- Canada campaign paused until about Q1 2027 pending licensing and a management decision (call 2026-11-27).
+- Market: mainly high-risk businesses needing euro settlement; euro settlement only for now; most clients come through personal connections (call 2026-11-27).
+- VIP360 staff may take over content calendars and CMS publishing; Aria is the possible internal owner (call 2026-11-27).
