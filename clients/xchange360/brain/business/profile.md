@@ -27,3 +27,6 @@ _Facts only, each with source and date. Calls cover 2026-06-10 to 2026-11-06 (10
 - Site publishing: content as MDX in Git; Pages CMS replaced Keystatic from 2026-08-14 (calls 2026-06-10, 2026-08-13). Hosting runs on Railway (call 2026-10-22).
 - Tools named: Ahrefs, Search Console, Attio, Dench, Claude, Pages CMS (calls 2026-06-26, 2026-09-24, 2026-08-13).
 - A conference presence is planned for January with the sister company (call 2026-09-24).
+- James, who led Xchange360 marketing, has left; marketing ownership is unresolved (call 2026-11-27).
+- No sales representative; hiring may begin January 2027 (call 2026-11-27).
+- Narrow market: mainly high-risk businesses needing euro settlement; one small-volume client came via the website, most clients come through personal networks (call 2026-11-27).

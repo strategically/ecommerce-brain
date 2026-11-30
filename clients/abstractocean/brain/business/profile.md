@@ -67,3 +67,5 @@ _Facts only, each with source and date._
 - Armor roll bought for about $700 and sold for about $1,900 (call 2026-11-19)
 - Dormant customers seen as a bigger opportunity than VIPs (call 2026-11-19)
 - Competitors: Tapps announced 20% off; TestBros had no promotion yet (call 2026-11-16)
+- Replacing Cybertruck revenue over the next 6 to 12 months is the priority; Rivian R2 accessories look like the main candidate (call 2026-11-30)
+- One Rivian R2 rear-bumper armor product sold about 30 units in a couple of weeks (call 2026-11-30)

@@ -55,3 +55,7 @@ _Current state as of the latest call (2026-11-10). Each line is dated; later cal
 
 ## Shared decisions with Spill 911
 - Budget reductions on 2025-06-17 were agreed for both accounts; ETP side is in the change-log. Spill 911 detail lives in its own client folder.
+
+## Update 2026-11-24
+- Shocks and struts category marketing to stop because of poor returns (call 2026-11-24).
+- Silverado filter-kit campaign to go live with SKUs and component details hidden, at current pricing first (call 2026-11-24).
