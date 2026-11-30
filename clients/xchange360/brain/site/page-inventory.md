@@ -7,3 +7,6 @@
 - Crypto Acceptance Index: API and database built 2026-10-21; front-end placement undecided (call 2026-10-22).
 - Landing pages on crypto business banking exist as QA drafts (call 2026-10-22).
 - Articles carry FAQ and author schema; author bios are linked to LinkedIn (call 2026-08-13).
+
+- Acceptance Index publication needs a refreshed database, article rewrite and front-end integration (call 2026-11-27).
+- Some custody and treasury pages were removed from the site for regulatory reasons (call 2026-11-27).

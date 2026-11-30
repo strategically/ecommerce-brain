@@ -7,3 +7,4 @@ Questions waiting on Sam. Empty is the goal.
 - Retainer value and AI credit budget are not on any call; the CFO agent cannot size the 10% budget without it.
 - The 2026-06-22 kickoff recording failed; recap with Matthias or James if its content matters.
 - Fyxer could not filter by attendee domain; matching used names and titles. The register now carries title keywords for both clients; blkgroup.com is shared with VIP 360, so domain alone is ambiguous.
+- 2026-11-27: Marketing ownership is unresolved after James left; Matthias reports back after talking to Aria and management. Decide how to position the retainer (consulting, lead-gen at arm's length, or scale back) before the Wednesday 2026-12-02 follow-up. Canada Google Ads build (T-004) is on hold. (call 2026-11-27)
