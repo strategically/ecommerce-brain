@@ -48,6 +48,30 @@ Why: Reconnect Friday 2026-11-27 to plan weekend activity.
 Context: [[brain/advertising/account-state]]
 Done when: Invite sent; weekend plan agreed
 
+## T-012 · Scale Cybertruck Shopping budget in steps toward $260
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: ROAS strong at $105/day; Sam plans about +$40 every two weeks (140, 180, 220, 260).
+Context: [[brain/advertising/account-state]]
+Done when: Each step applied one at a time, Pete notified, and logged
+
+## T-013 · Stop extra $150/day Meta Black Friday spend
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Sale ends midnight 2026-11-30; no point driving Meta traffic in the final hours.
+Context: [[brain/advertising/account-state]]
+Done when: Extra spend off before the sale ends and logged
+
+## T-014 · Trim weak Model 3 and Cybertruck campaigns
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Marginal or break-even weeks; keep Broad, Shopping and PPF.
+Context: [[brain/advertising/account-state]]
+Done when: Campaigns reworked or paused after notifying Pete; change logged
+
+## T-015 · Plan next growth step and the "magic 30" target
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Need a plan to replace Cybertruck value; target meaning unclear.
+Context: [[brain/business/targets]]
+Done when: Plan agreed on the next weekly call
+
 ## Waiting on client
 
 ## T-005 · Update site and send remaining campaign email Saturday
@@ -73,6 +97,18 @@ Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-23
 Why: Email Thursday evening or Friday, non-opener follow-up Fri-Sat; possible 25% single-SKU armor offer to Cybertruck owners.
 Context: [[brain/site/page-inventory]]
 Done when: Emails sent; armor promo decision made
+
+## T-016 · End sale at midnight and send final-chance emails
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: No extension of the sale.
+Context: [[brain/site/page-inventory]]
+Done when: Sale off at midnight 2026-11-30; emails sent
+
+## T-017 · Evaluate customer-requested Rivian R2 armor areas
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: Customers have written in asking for other areas.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Viability decision on each requested area
 
 ## Done (last 30 days)
 

@@ -77,3 +77,5 @@ _To confirm with the client. Conflicting, garbled or unlabelled figures are list
 - How much AOV lift comes from PDP tools versus Google (call 2026-11-16)
 - Call 2026-11-23: Google-reported conversion value $19,377 versus about $10,848 read out for the same week; Sam said the gap is odd and one large PMax PPF order may be misdated (call 2026-11-23).
 - Call 2026-11-23: summary shows spend of "$38,000" against revenue of about $17,000; likely garbled, currency and period unconfirmed (call 2026-11-23).
+- Call 2026-11-30: meaning of the "magic 30" and "35" numbers (unit and period not stated) (call 2026-11-30).
+- Call 2026-11-30: whether the 20% screens price cut drove the rise in screen sales; screens may be overpriced by 10-15% (Sam's guess) (call 2026-11-30).
