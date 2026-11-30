@@ -7,3 +7,4 @@ Questions waiting on Sam. Empty is the goal.
 - Retainer value and AI credit budget are not on any call; the CFO agent cannot size the 10% budget without it.
 - The 2026-06-22 kickoff recording failed; recap with Matthias or James if its content matters.
 - Fyxer could not filter by attendee domain; matching used names and titles. The register now carries title keywords for both clients; blkgroup.com is shared with VIP 360, so domain alone is ambiguous.
+- 2026-11-27: James has left and Xchange360 has no marketing owner; Canada campaign and December outreach are paused. T-004 to T-006 (Canada Google Ads build, landing pages) may be moot. Please decide the retainer scope with Matthias and Aria (follow-up proposed 2026-12-02). (call 2026-11-27)
