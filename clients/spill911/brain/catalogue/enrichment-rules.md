@@ -39,3 +39,8 @@ Vendor (brand), manufacturer part number, benefits and features (short bullets),
 - Product-specific PDFs uploaded as content files via a Matrixify export; fix the certificate 404 (call 2026-10-30).
 - Update existing website products first; newly added products stay draft until priced by Bill (call 2026-10-30).
 - Complete product enrichment before pushing the feed (call 2026-10-14). Publish enrichment metafields to Shopify and overlay the enriched feed in Merchant Center, keeping the existing Simprosys feed (call 2026-04-29).
+
+## Added from call 2026-11-25
+- Add brand names to product titles and apply product taxonomy across the catalogue (call 2026-11-25)
+- Standardise core fields first (dimensions, weight, materials, safety information), then enrich product- and brand-specific information into storefront and schema (call 2026-11-25)
+- Existing Shopify agentic-catalogue field configuration left unchanged for now (call 2026-11-25)

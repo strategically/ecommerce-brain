@@ -26,3 +26,8 @@ _Facts from calls only. Page-level traffic numbers live in the database._
 ## Added from call 2026-11-20
 - Calculator-led traffic tested in prior 12 months reduced conversions; keep personal service central (call 2026-11-20)
 - Planned: click-to-call email capture with Woopra identify; tracked shipping-status page for draft-order customers (call 2026-11-20)
+
+## Added from call 2026-11-27
+- Accessory product data was incorrect and is being corrected via patch and Matrixify import (call 2026-11-27)
+- Product-page redesign approved for testing: clearer specifications, support information, possible gated resource (call 2026-11-27)
+- Phone numbers to be click-to-reveal with landing-page UTMs attached, no email required at the click (call 2026-11-27)

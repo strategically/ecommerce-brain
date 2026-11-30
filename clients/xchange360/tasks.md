@@ -36,6 +36,18 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-015 · Email Matthias the acceptance-index implementation artifact and content spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for the link and the artifact after the call.
+Context: [[calls/2026-11-27-6uo7bp]]
+Done when: Email drafted (Sam sends)
+
+## T-016 · Schedule follow-up with Matthias and Aria (target Wednesday 2026-12-02)
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Decide how work continues after James left.
+Context: [[calls/2026-11-27-6uo7bp]]
+Done when: Invite sent
+
 ## Waiting on client
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
@@ -67,6 +79,18 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-017 · Decide marketing ownership and Aria's role; report back next week
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James left; outreach is off for December.
+Context: [[calls/2026-11-27-6uo7bp]]
+Done when: Ownership decision shared
+
+## T-018 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Drafts ready; style pass pending.
+Context: [[calls/2026-11-27-6uo7bp]]
+Done when: Feedback received
 
 ## Done (last 30 days)
 
