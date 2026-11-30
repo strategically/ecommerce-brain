@@ -6,6 +6,18 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
+## T-011 · Email Matthias the acceptance-index implementation artifact
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked what his side must do to refresh the index and get it live.
+Context: [[calls/2026-11-27]]
+Done when: Email sent (draft only; Sam sends)
+
+## T-012 · Schedule follow-up with Matthias and Aria
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Marketing ownership and next steps after James's departure.
+Context: [[calls/2026-11-27]]
+Done when: Invite sent for about Wednesday 2026-12-02
+
 ## T-001 · Expand Crypto Acceptance Index to 8 to 10 markets
 Owner: Sam · Status: proposed · Agreed: call 2026-11-06
 Why: Index is the main link-building asset.
@@ -29,6 +41,7 @@ Owner: Sam · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Canada is the first market; estimated about a day to build.
 Context: [[brain/advertising/account-state]]
 Done when: ad sets built in the new account.
+Update: Canada marketing campaign paused until about Q1 2027 pending licensing and management decision (call 2026-11-27).
 
 ## T-005 · Review landing page draft and send comments or video
 Owner: Sam · Status: proposed · Agreed: call 2026-10-22
@@ -37,6 +50,18 @@ Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
 ## Waiting on client
+
+## T-013 · Decide Xchange360 marketing ownership and Aria's role
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James left; Xchange360 has no marketing or sales owner.
+Context: [[brain/business/profile]]
+Done when: Owner named; Matthias reports back to Sam
+
+## T-014 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Drafts are ready; style pass about to start.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
@@ -61,6 +86,7 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Data refreshes must flow to the page.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: live data refreshes on the front end.
+Update: index refresh also needs updated data and an article rewrite before the front-end integration (call 2026-11-27).
 
 ## T-010 · Confirm MiCA licence timing for Europe content
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
