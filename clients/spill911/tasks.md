@@ -6,11 +6,37 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
-_None yet._
+## T-001 · Set up offline-sales data layer
+Owner: Sam · Status: proposed · Agreed: call 2026-11-25
+Why: Offline sales need reconciling with online data for AI reporting.
+Context: [[brain/business/profile]]
+Done when: Offline spreadsheet data linked and reconciled
+
+## T-002 · Propose Bing budget increase of about $500 every two weeks
+Owner: Sam · Status: proposed · Agreed: call 2026-11-25
+Why: John willing to consider while monitoring; may cut over year-end slowdown.
+Context: [[brain/advertising/account-state]]
+Done when: John approves; change logged (Sam applies in Stage 1)
 
 ## Waiting on client
 
-_None yet._
+## T-003 · Review HubSpot and other CRM options
+Owner: John (client) · Status: proposed · Agreed: call 2026-11-25
+Why: Customer records and follow-up need a home.
+Context: [[brain/business/profile]]
+Done when: Options reviewed in December
+
+## T-004 · Automate follow-up for Vestil product-information downloads
+Owner: John (client) · Status: proposed · Agreed: call 2026-11-25
+Why: Manual follow-up is inconsistent.
+Context: [[brain/business/profile]]
+Done when: Automated flow live
+
+## T-005 · Decide customer record and knowledge storage (database or CRM)
+Owner: John and William (client) · Status: proposed · Agreed: call 2026-11-25
+Why: Supports customer communication and later AI processes.
+Context: [[brain/business/profile]]
+Done when: Approach agreed
 
 ## Done (last 30 days)
 

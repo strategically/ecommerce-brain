@@ -36,7 +36,31 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-011 · Email Matthias the acceptance-index implementation artifact and content spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for the artifact and link by email after the call.
+Context: [[calls/2026-11-27]]
+Done when: Email sent (draft only; Sam sends)
+
+## T-012 · Schedule follow-up with Matthias and Aria
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Marketing ownership discussion; Wednesday 2026-12-02 targeted.
+Context: [[calls/2026-11-27]]
+Done when: Invite sent
+
 ## Waiting on client
+
+## T-015 · Discuss marketing ownership and Aria's role internally and report back
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James left; Xchange360 has no marketing owner.
+Context: [[calls/2026-11-27]]
+Done when: Matthias reports outcome next week
+
+## T-016 · Review month-five content spreadsheet and send feedback
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: First drafts are written and about to be edited.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
