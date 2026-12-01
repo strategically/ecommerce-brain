@@ -36,6 +36,30 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-011 · Discuss marketing ownership and Aria's role internally, report back
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James left; ownership of Xchange360 marketing is unresolved.
+Context: [[calls/2026-11-27]]
+Done when: Matthias reports decision or status to Sam
+
+## T-012 · Review month-five content spreadsheet and send feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Drafts for new articles and six refreshes are ready for review.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received or articles replaced
+
+## T-013 · Email Matthias the Crypto Acceptance Index implementation brief
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Index publication needs data refresh, article rewrite and front-end integration.
+Context: [[brain/site/content-plan]]
+Done when: Email sent
+
+## T-014 · Schedule follow-up with Matthias and Aria for Wednesday 2026-12-02
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Agreed on the call, subject to availability.
+Context: [[calls/2026-11-27]]
+Done when: Invite sent
+
 ## Waiting on client
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
@@ -61,6 +85,7 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Data refreshes must flow to the page.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: live data refreshes on the front end.
+Update (call 2026-11-27): still open; needs refreshed index data, article rewrite from the dataset, and front-end integration. Sam to email the brief (T-013).
 
 ## T-010 · Confirm MiCA licence timing for Europe content
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24

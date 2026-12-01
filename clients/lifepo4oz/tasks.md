@@ -30,6 +30,42 @@ Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
+## T-006 · Recheck supplier data and correct accessory product specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Conflicting specs (e.g. cycle life) across the catalogue.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Patch applied and spec conflicts resolved
+
+## T-007 · Send Ernest the list of products needing accurate specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest will request supplier spec sheets.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: List sent
+
+## T-008 · Ask supplier for specification sheets
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Needed to correct product data.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Sheets received by Sam
+
+## T-009 · Compare chat counts and conversions across date ranges
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Chat volume dropped sharply after the AI chat was introduced.
+Context: [[calls/2026-11-27]]
+Done when: Counts and conversions shared with Sam
+
+## T-010 · Roll out new accessory product-page layout as a test
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest approved testing the layout.
+Context: [[brain/site/page-inventory]]
+Done when: Layout live and result read out
+
+## T-011 · Share Zoho quote figures, theme upgrade email and copycat-site details
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Inputs requested on the call; some may not be obtainable.
+Context: [[calls/2026-11-27]]
+Done when: Items sent or declined
+
 ## Waiting on client
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
