@@ -67,3 +67,8 @@ _Facts only, each with source and date._
 - Armor roll bought for about $700 and sold for about $1,900 (call 2026-11-19)
 - Dormant customers seen as a bigger opportunity than VIPs (call 2026-11-19)
 - Competitors: Tapps announced 20% off; TestBros had no promotion yet (call 2026-11-16)
+
+## Added from call 2026-11-30
+- Pete is now cutting armor himself and has found an armor supplier; demand is high (call 2026-11-30).
+- Rivian R2 accessories show strong demand; each new product takes a long time to develop (call 2026-11-30).
+- A gift card promotion is in place (call 2026-11-30).

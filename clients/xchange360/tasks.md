@@ -36,6 +36,18 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-014 · Email Matthias the acceptance-index implementation artifact and content spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for the artifact and link by email so he can action the index refresh and review month-five content.
+Context: [[calls/2026-11-27]]
+Done when: Email sent (draft only; Sam sends)
+
+## T-015 · Schedule follow-up with Matthias and Aria for Wednesday 2026-12-02
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Decide marketing ownership after James's departure.
+Context: [[calls/2026-11-27]]
+Done when: Invite sent and accepted
+
 ## Waiting on client
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
@@ -58,7 +70,7 @@ Done when: ideas received.
 
 ## T-009 · Integrate Index API into the front end
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
-Why: Data refreshes must flow to the page.
+Why: Data refreshes must flow to the page. Update 2026-11-27: index needs refreshed database data, article rewrite and front-end integration; Sam to send the implementation artifact (see T-014).
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: live data refreshes on the front end.
 
@@ -67,6 +79,18 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-016 · Resolve marketing ownership and Aria's role, report back
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James left; outreach is off for December; no sales representative.
+Context: [[calls/2026-11-27]]
+Done when: Owner named and scope for Sam confirmed
+
+## T-017 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Drafts ready; custody and treasury topics to be avoided.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
 
 ## Done (last 30 days)
 

@@ -26,3 +26,8 @@ _Facts from calls only. Page-level traffic numbers live in the database._
 ## Added from call 2026-11-20
 - Calculator-led traffic tested in prior 12 months reduced conversions; keep personal service central (call 2026-11-20)
 - Planned: click-to-call email capture with Woopra identify; tracked shipping-status page for draft-order customers (call 2026-11-20)
+
+## Added from call 2026-11-27
+- Live chat is AI-driven because human replies were slow or absent (call 2026-11-27).
+- A resources page with wiring diagrams and videos is in progress; the resources already exist on the site (call 2026-11-27).
+- Proposed accessory product-page layout approved for testing (call 2026-11-27).
