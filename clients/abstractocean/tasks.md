@@ -14,7 +14,7 @@ Done when: Test live in Round 42 with result read-out
 
 ## T-002 · Increase Cybertruck campaign budget toward about $100
 Owner: Sam · Status: proposed · Agreed: call 2026-11-19
-Why: Campaign running strongly; increase expected to add about 1.77 conversions.
+Why: Campaign running strongly; increase expected to add about 1.77 conversions. Update (call 2026-11-30): budget reached $105 per day; see T-012.
 Context: [[brain/advertising/account-state]]
 Done when: Budget stepped up and logged
 
@@ -44,9 +44,33 @@ Done when: Dashboard shared with Pete for review
 
 ## T-010 · Send Friday meeting invite and plan Black Friday weekend
 Owner: Sam · Status: proposed · Agreed: call 2026-11-23
-Why: Reconnect Friday 2026-11-27 to plan weekend activity.
+Why: Reconnect Friday 2026-11-27 to plan weekend activity. Update (call 2026-11-30): a Pete and Sam call took place 2026-11-30; whether the Friday plan was agreed is not recorded.
 Context: [[brain/advertising/account-state]]
 Done when: Invite sent; weekend plan agreed
+
+## T-012 · Step Cybertruck Shopping budget up about $40 every two weeks toward $260
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Campaign returning 5.55 at $105 per day; Google suggests headroom to $260. Updates T-002 (budget reached $105).
+Context: [[brain/advertising/account-state]]
+Done when: Each step applied and logged
+
+## T-013 · Stop the extra $150 per day Meta sale spend before the sale ends
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Sale closes midnight 2026-11-30; Meta spend no longer justified.
+Context: [[brain/advertising/account-state]]
+Done when: Extra Meta spend off and logged
+
+## T-014 · Trim weak Model 3 and Cybertruck campaigns
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Marginal or loss-making weeks; Pete agreed to the broad direction. Specific campaigns still to be named.
+Context: [[brain/advertising/account-state]]
+Done when: Campaigns named, trimmed and logged
+
+## T-015 · Review next growth plan and "magic 30" target with Pete
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Planned for the following week.
+Context: [[brain/business/targets]]
+Done when: Plan and target agreed
 
 ## Waiting on client
 
@@ -70,9 +94,15 @@ Done when: Dashboard live and campaign emails generated through it
 
 ## T-011 · Send Black Friday emails and assess armor promo
 Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-23
-Why: Email Thursday evening or Friday, non-opener follow-up Fri-Sat; possible 25% single-SKU armor offer to Cybertruck owners.
+Why: Email Thursday evening or Friday, non-opener follow-up Fri-Sat; possible 25% single-SKU armor offer to Cybertruck owners. Update (call 2026-11-30): sale ran to midnight 2026-11-30 with final-chance emails; armor promo outcome not stated.
 Context: [[brain/site/page-inventory]]
 Done when: Emails sent; armor promo decision made
+
+## T-016 · Evaluate viability of armour for additional vehicle areas customers requested
+Owner: Pete (client) · Status: waiting-on-client · Agreed: call 2026-11-30
+Why: Several customers asked for other areas.
+Context: [[brain/catalogue/feed-state]]
+Done when: Viability decision made
 
 ## Done (last 30 days)
 
