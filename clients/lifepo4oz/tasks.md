@@ -6,6 +6,24 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
+## T-006 · Recheck supplier data and fix inconsistent cycle-life specs in the catalogue
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Conflicting cycle-life claims across products.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Specs consistent per cell model
+
+## T-007 · Test the proposed accessory product-page layout
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest approved trying it.
+Context: [[brain/site/page-inventory]]
+Done when: Layout live and compared with the old page
+
+## T-008 · Fix stacked Black Friday discount issue and assess result
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Discount stacked to about 50%.
+Context: [[brain/site/page-inventory]]
+Done when: Cause fixed and confirmed
+
 ## T-001 · Email proposed Google Ads plan to client
 Owner: Sam · Status: proposed · Agreed: call 2026-11-20
 Why: Agreed on the weekly call; client to review before the following week.
@@ -31,6 +49,12 @@ Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
 ## Waiting on client
+
+## T-009 · Provide Zoho quote figures and chat comparison
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Needed for attribution and chat analysis.
+Context: [[brain/advertising/account-state]]
+Done when: Figures received
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
 Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20

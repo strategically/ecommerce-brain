@@ -8,3 +8,6 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+
+- Who owns Xchange360 marketing and lead follow-up; whether the retainer is shared with VIP360 (call 2026-11-27).
+- Whether the Canada campaign resumes in Q1 2027 (call 2026-11-27).

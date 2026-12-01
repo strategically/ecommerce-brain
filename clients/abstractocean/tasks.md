@@ -6,6 +6,30 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
+## T-012 · Scale Cybertruck shopping budget in $40 steps toward $260
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Strong campaign; Google recommends higher budget; steps limit ROAS dilution.
+Context: [[brain/advertising/account-state]]
+Done when: Budget stepped up every two weeks and each step logged
+
+## T-013 · Trim weak Model 3 and Cybertruck campaigns
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Marginal or break-even weeks; trim to lift account return.
+Context: [[brain/advertising/account-state]]
+Done when: Campaigns paused or cut and change logged
+
+## T-014 · Confirm additional $150/day Meta sale spend is off
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30 (due 2026-11-30, before sale end)
+Why: Sale ended at midnight 2026-11-30.
+Context: [[brain/advertising/account-state]]
+Done when: Meta daily spend back to pre-sale level
+
+## T-015 · Review growth plan and "magic 30" target with Pete
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30 (next week)
+Why: Agreed next step after sale.
+Context: [[brain/business/targets]]
+Done when: Plan and target defined and written to targets.md
+
 ## T-001 · A/B test Complete Your Setup placement under buy buttons
 Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-16
 Why: 72% of mobile visitors never see the add-ons widget.
@@ -13,10 +37,11 @@ Context: [[brain/site/page-inventory]]
 Done when: Test live in Round 42 with result read-out
 
 ## T-002 · Increase Cybertruck campaign budget toward about $100
-Owner: Sam · Status: proposed · Agreed: call 2026-11-19
+Owner: Sam · Status: done · Agreed: call 2026-11-19
 Why: Campaign running strongly; increase expected to add about 1.77 conversions.
 Context: [[brain/advertising/account-state]]
 Done when: Budget stepped up and logged
+Update: budget at $105 per day on 2026-11-30, up from $80 the day before (call 2026-11-30); continued by the $260 step plan below.
 
 ## T-003 · Activate ads and issue release notes after rebrand
 Owner: Sam · Status: proposed · Agreed: call 2026-11-19
@@ -49,6 +74,18 @@ Context: [[brain/advertising/account-state]]
 Done when: Invite sent; weekend plan agreed
 
 ## Waiting on client
+
+## T-016 · End sale at midnight 2026-11-30 and send final-chance emails
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: No extension.
+Context: [[brain/advertising/account-state]]
+Done when: Sale closed
+
+## T-017 · Evaluate viability of customer-requested armor areas
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: Customers asked for additional armor areas.
+Context: [[brain/site/page-inventory]]
+Done when: Decision per area
 
 ## T-005 · Update site and send remaining campaign email Saturday
 Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-19
