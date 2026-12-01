@@ -6,7 +6,35 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
-_None yet._
+## T-002 · Reduce Google Ads budget to agreed level during Black Friday and monitor
+Owner: Sam · Status: proposed · Agreed: call 2026-11-24
+Why: Agreed with Pat; figure given as 105 with unit not stated.
+Context: [[brain/advertising/account-state]]
+Done when: Budget set after unit confirmed; performance reviewed
+
+## T-003 · Update shipping language, recommendation rules and comparison data
+Owner: Sam · Status: proposed · Agreed: call 2026-11-24
+Why: Cutoff noon MST; no guaranteed dates; antenna, coax, mounts; size and review-based comparisons.
+Context: [[brain/site/page-inventory]]
+Done when: Changes live on product pages
+
+## T-004 · Fix Shopify preview access and send Pat a working link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-24
+Why: Preview needed a view=CRO parameter.
+Context: [[brain/site/page-inventory]]
+Done when: Pat can open preview
+
+## T-005 · Finalise Black Friday promotion and send details for Google Ads
+Owner: Pat (client) · Status: proposed · Agreed: call 2026-11-24
+Why: Approval can take about 48 hours.
+Context: [[calls/2026-11-24]]
+Done when: Offer details sent
+
+## T-006 · Review updated preview
+Owner: Pat (client) · Status: proposed · Agreed: call 2026-11-24
+Why: After Sam sends link.
+Context: [[calls/2026-11-24]]
+Done when: Feedback given
 
 ## Waiting on client
 

@@ -6,3 +6,5 @@ Questions waiting on Sam. Empty is the goal.
 - **"Private bank" positioning.** VIP 360 is not a licensed bank (call 2026-10-02). Confirm with VIP 360 what wording is allowed in content.
 - **MCC count.** Four or "six or seven" approved; get the written list (calls 2026-09-17, 2026-10-27).
 - **MCC overlap with Xchange360.** The Xchange360 plan routes high-risk MCC content to VIP 360, but approved a refresh of its MCC article on 2026-11-06. Decide which site owns MCC content.
+
+- 2026-11-27: Xchange360 may move marketing responsibility toward VIP 360 staff (Aria) after James left, possibly as a shared working model. No terms agreed; see clients/xchange360/escalations.md (call 2026-11-27).
