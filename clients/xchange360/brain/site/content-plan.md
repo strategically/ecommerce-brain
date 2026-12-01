@@ -50,3 +50,5 @@ Source: Xchange360 30-Day Content Plan workbook (prepared 2026-08-20; calendar t
 - Confirm which Batch 2 and 3 pieces are actually published. The workbook statuses were not updated after 2026-08-20.
 - R3 (MCC codes refresh) conflicts with the earlier "MCC content belongs to VIP 360" rule; confirm which plan owns it.
 - Workbook rows for Genius Act, DEX vs CEX and DeFi sit unattributed in the requests tab; ownership and slot undecided.
+- Month-five drafts: new articles plus six refreshes ready; Matthias to review spreadsheet (call 2026-11-27).
+- Index publication needs database refresh, article rewrite and front-end integration; link building plus the Index is the ranking unlock (call 2026-11-27).

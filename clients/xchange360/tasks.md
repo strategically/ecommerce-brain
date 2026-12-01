@@ -36,6 +36,18 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-011 · Send Matthias the Acceptance Index implementation artifact by email
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Index needs data refresh, article rewrite and front-end integration; Matthias asked for the steps.
+Context: [[brain/site/content-plan]]
+Done when: Email sent
+
+## T-012 · Schedule follow-up with Matthias and Aria for Wednesday 2026-12-02
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Discuss marketing ownership and Aria's role.
+Context: [[brain/business/profile]]
+Done when: Invite sent
+
 ## Waiting on client
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
@@ -67,6 +79,18 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-013 · Discuss marketing ownership and Aria's role internally and report back
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James left; ownership of Xchange360 marketing unresolved.
+Context: [[brain/business/open-questions]]
+Done when: Ownership decision communicated to Sam
+
+## T-014 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Drafts ready; Matthias asked for the link by email.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
 
 ## Done (last 30 days)
 

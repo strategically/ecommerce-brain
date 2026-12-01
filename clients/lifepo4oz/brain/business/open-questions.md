@@ -52,3 +52,5 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 - Meta spend split between warm and cold/broad audiences (call 2026-11-20)
 - Monthly operating expenses: client to restate once categories clarified (call 2026-11-20)
 - Woopra cookie expiry per browser unconfirmed (call 2026-11-20)
+- Conflicting cycle-life claims across the catalogue are being rechecked against supplier data (call 2026-11-27).
+- Black Friday discount stacked 25% on 25%; whether those orders are honoured and how to prevent a repeat (call 2026-11-27).

@@ -30,6 +30,18 @@ Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
+## T-006 · Recheck supplier data and correct inconsistent product specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Conflicting cycle-life claims across the catalogue; client confirms 10,000 cycles for MB56 and 314 cells and 8,000 for 280 cells.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Catalogue specs corrected and consistent with supplier data
+
+## T-007 · Implement approved accessory product-page layout test
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest approved trying clearer specs and support information.
+Context: [[brain/site/page-inventory]]
+Done when: Layout live and test running
+
 ## Waiting on client
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
@@ -37,6 +49,24 @@ Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20
 Why: Needed for the tracking build.
 Context: [[brain/site/page-inventory]]
 Done when: Items received by Sam
+
+## T-008 · Compare chat counts across date ranges and check conversions
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Chats fell from about 12 to one a week; need to know if AI chat is the cause.
+Context: [[brain/business/open-questions]]
+Done when: Counts and conversions sent to Sam
+
+## T-009 · Provide Zoho quote figures when available
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Needed to link quotes to attribution.
+Context: [[brain/business/open-questions]]
+Done when: Figures received
+
+## T-010 · Forward email about possible theme upgrade
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Sam to review the upgrade.
+Context: [[brain/site/page-inventory]]
+Done when: Email received
 
 ## Done (last 30 days)
 
