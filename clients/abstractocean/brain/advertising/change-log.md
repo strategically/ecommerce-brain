@@ -4,6 +4,7 @@ _Newest first. Currency not stated on most calls (the 2025-10-22 call used pound
 
 | Date | Change | Source |
 |---|---|---|
+| 2026-11-30 | Black Friday / Cyber Monday sale ends midnight 2026-11-30, not extended; extra Meta sale spend (about $150 a day) to stop before it ends; plan to step Cybertruck shopping budget from 105 toward 260 a day (about +$40 every two weeks) and trim weak Model 3 and Cybertruck campaigns; Pete agreed with direction (proposed, not yet applied) | call 2026-11-30 |
 | 2026-11-09 | Black Friday Meta campaigns to target customers and visitors; do not change Google and Shopify account connections until Google advises; Google restructure moved about $1,000 to $1,400 toward vehicle-part campaigns | call 2026-11-09 |
 | 2026-11-02 | Remove branded queries from Google campaigns; segmented campaigns (screens, exterior, interior organisers, lighting) to launch over two to three weeks; recommended larger Meta budget for Cybertruck creative; lower tROAS lifted spend and revenue but returns fell | call 2026-11-02 |
 | 2026-10-19 | Shopping split: collected products at tROAS 500, own products at tROAS 300; PPF budget $150/day, to $300/day if ROAS at 2.5 or above | call 2026-10-19 |
