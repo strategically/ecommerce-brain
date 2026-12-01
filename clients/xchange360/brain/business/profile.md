@@ -27,3 +27,9 @@ _Facts only, each with source and date. Calls cover 2026-06-10 to 2026-11-06 (10
 - Site publishing: content as MDX in Git; Pages CMS replaced Keystatic from 2026-08-14 (calls 2026-06-10, 2026-08-13). Hosting runs on Railway (call 2026-10-22).
 - Tools named: Ahrefs, Search Console, Attio, Dench, Claude, Pages CMS (calls 2026-06-26, 2026-09-24, 2026-08-13).
 - A conference presence is planned for January with the sister company (call 2026-09-24).
+
+## Added from call 2026-11-27
+- James Hickson has left the company; Xchange360 marketing ownership is unresolved and there is no sales representative (hiring may start January 2027) (call 2026-11-27).
+- No CEO currently named and the company is restructuring; strategy for public marketing is under review (call 2026-11-27).
+- Online discovery has brought one small-volume client; most clients come through personal networks; current focus is high-risk businesses needing euro settlement (call 2026-11-27).
+- Custody and treasury pages were removed from the website for regulatory reasons (call 2026-11-27).

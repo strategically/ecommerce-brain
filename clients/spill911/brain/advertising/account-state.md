@@ -35,3 +35,4 @@ _As of the latest call (2026-11-11). Qualitative only; numbers are in the databa
 - Google Ads conversion data missing, understating results (call 2026-03-04). URL-level tracking in Looker Studio against a product baseline (calls 2026-01-07, 2026-01-21).
 - Attribution is last-click in Shopify; referred and offline orders unmatched (call 2025-08-06). Woopra reassessment after revenue stabilises (call 2026-07-22).
 - Closed-loop tracking via HubSpot planned after the government season (call 2026-09-16).
+- Bing increase of about $500 every two weeks proposed, not agreed; may be cut over the year-end slowdown (call 2026-11-25).

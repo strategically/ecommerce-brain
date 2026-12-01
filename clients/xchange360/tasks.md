@@ -26,7 +26,7 @@ Done when: email sent.
 
 ## T-004 · Build Google Ads campaigns once admin access is granted
 Owner: Sam · Status: waiting-on-client · Agreed: call 2026-10-22
-Why: Canada is the first market; estimated about a day to build.
+Why: Canada is the first market; estimated about a day to build. Update (call 2026-11-27): Canada campaign paused until about Q1 2027; do not build until restarted.
 Context: [[brain/advertising/account-state]]
 Done when: ad sets built in the new account.
 
@@ -40,7 +40,7 @@ Done when: feedback sent to Matthias.
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
-Why: Ads cannot run without billing.
+Why: Ads cannot run without billing. Update (call 2026-11-27): Canada campaign paused until about Q1 2027 pending licensing and management.
 Context: [[brain/advertising/account-state]]
 Done when: admin access granted.
 
@@ -78,3 +78,28 @@ _None yet._
 - T-013 · Matthias · Approve Month 5 titles #39-#53, confirm Swiss status wording, MiCA wording and custody boundary · waiting on client
 - T-014 · Sam · Decide whether help-centre and onboarding docs become a Cycle 2 content workstream (Matthias, product call) · due: TBC
 See `brain/site/content-plan.md`.
+
+## Added from call 2026-11-27
+## T-014 · Email Matthias the acceptance-index implementation artifact and spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Index needs refreshed data, a rewritten article and frontend integration.
+Context: [[calls/2026-11-27]]
+Done when: email sent (draft only; Sam sends).
+
+## T-015 · Schedule follow-up with Matthias and Aria
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Decide marketing ownership and how work is shared with VIP 360. Tentative Wednesday 2026-12-02.
+Context: [[calls/2026-11-27]]
+Done when: invite accepted.
+
+## T-016 · Discuss marketing ownership and Aria's role internally; report back
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James left; marketing ownership unresolved.
+Context: [[calls/2026-11-27]]
+Done when: answer received.
+
+## T-017 · Review month-five content spreadsheet and send feedback
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Drafts are ready; Estelle waiting.
+Context: [[calls/2026-11-27]]
+Done when: feedback received.
