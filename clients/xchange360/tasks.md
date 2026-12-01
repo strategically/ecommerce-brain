@@ -6,6 +6,18 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
+## T-011 · Email Matthias the acceptance-index implementation artifact
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Index needs refreshed data and front-end integration.
+Context: [[calls/2026-11-27]]
+Done when: Email sent (draft only; Sam sends)
+
+## T-012 · Schedule follow-up with Matthias and Aria
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27 (Wednesday after the call)
+Why: Settle marketing ownership and a shared Xchange360 / VIP360 working model.
+Context: [[calls/2026-11-27]]
+Done when: Invite sent
+
 ## T-001 · Expand Crypto Acceptance Index to 8 to 10 markets
 Owner: Sam · Status: proposed · Agreed: call 2026-11-06
 Why: Index is the main link-building asset.
@@ -13,10 +25,11 @@ Context: [[calls/2026-11-06-5d2rbl]]
 Done when: 8 to 10 markets sampled at about 50 sellers each with verified evidence.
 
 ## T-002 · Build how-to content batch and refresh position-nine articles
-Owner: Sam · Status: proposed · Agreed: call 2026-11-06
+Owner: Sam · Status: in-progress · Agreed: call 2026-11-06
 Why: Long-tail how-to queries and refreshes are the agreed content plan.
 Context: [[calls/2026-11-06-5d2rbl]]
 Done when: six how-to guides drafted and the high-impression articles refreshed.
+Update: month-five first drafts written, new articles plus six refreshes, with style pass next (call 2026-11-27).
 
 ## T-003 · Email Matthias his required actions and tracking items
 Owner: Sam · Status: proposed · Agreed: call 2026-11-06
@@ -37,6 +50,18 @@ Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
 ## Waiting on client
+
+## T-013 · Decide marketing ownership and Aria's role; report back
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James has left.
+Context: [[calls/2026-11-27]]
+Done when: Answer received
+
+## T-014 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Drafts ready; six refreshes plus new articles.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
