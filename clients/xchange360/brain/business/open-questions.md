@@ -8,3 +8,6 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+- Who owns marketing and sales follow-up after James left; sales hire possibly January 2027 (calls 2026-11-27, 2026-12-02).
+- Whether the outreach system James built was for Xchange360 or VIP 360; code location unknown (call 2026-12-02).
+- Remaining balances on the Xchange360 and VIP 360 contracts not in the repo (call 2026-12-02).

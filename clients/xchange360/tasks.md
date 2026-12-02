@@ -36,6 +36,18 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-011 · Email Matthias the acceptance-index implementation artifact and content spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Index needs data refresh, rewritten article and front-end work.
+Context: [[brain/site/content-plan]]
+Done when: Email sent
+
+## T-012 · Send remaining contract balances and a proposal
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Matthias and Adam need balances; outputs and results focus.
+Context: [[brain/business/open-questions]]
+Done when: Document sent before 2026-12-09
+
 ## Waiting on client
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
@@ -67,6 +79,24 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-013 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Month five drafts ready.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
+
+## T-014 · Decide marketing ownership and Ariya role
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James left; outreach off.
+Context: [[brain/business/open-questions]]
+Done when: Answer reported
+
+## T-015 · Find James outreach system and code
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Possible base for later outreach; client unclear.
+Context: [[brain/business/open-questions]]
+Done when: Status and code located
 
 ## Done (last 30 days)
 
