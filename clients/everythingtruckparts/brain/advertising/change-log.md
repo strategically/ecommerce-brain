@@ -4,6 +4,7 @@ _Account, feed and strategy changes in date order. Each entry is what was agreed
 
 | Date | Change | Supersedes / note | Source |
 |---|---|---|---|
+| 2026-11-24 | Stop marketing shocks and struts; launch Silverado filter-kit campaign without component details | | (call 2026-11-24) |
 | 2025-04-29 | Mention in Fleet Guard ads that customers get 10% off for 12 or more of the same filter (action for John). | Offer under discussion; John doubts margins allow it. | (call 2025-04-29) |
 | 2025-05-23 | Raise target ROAS on the filter side to cut low-quality traffic, accepting Google may reduce traffic overall. | | (call 2025-05-23) |
 | 2025-06-17 | Added conversion goals (including add-to-cart) said to have raised traffic and conversions. Ad spend cut to $500 per week (about $70/day) until site improvements are made; no further scaling until a seven-day review. Spill 911 spend was cut in the same call (see its own folder). | Add-to-cart goal reversed 2025-06-27. | (call 2025-06-17) |

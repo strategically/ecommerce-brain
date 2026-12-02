@@ -30,6 +30,24 @@ Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
+## T-006 · Apply accessory product-data patch and recheck supplier specs
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Incorrect accessory data and conflicting cycle-life claims.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Patch applied and product data rechecked
+
+## T-007 · Build new accessory product-page layout for testing
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest approved trying the layout.
+Context: [[brain/site/page-inventory]]
+Done when: Layout live as a test with result tracked
+
+## T-008 · Run metafield import with Matrixify 500-metafield plan, then cancel plan
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Selected plan covers the import.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Import done and subscription cancelled
+
 ## Waiting on client
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
@@ -37,6 +55,12 @@ Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20
 Why: Needed for the tracking build.
 Context: [[brain/site/page-inventory]]
 Done when: Items received by Sam
+
+## T-009 · Ask supplier for specification sheets for generic products
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Bus bar and similar products have no verified manufacturer specs.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Spec sheets received by Sam
 
 ## Done (last 30 days)
 

@@ -29,12 +29,31 @@ Owner: Sam · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Canada is the first market; estimated about a day to build.
 Context: [[brain/advertising/account-state]]
 Done when: ad sets built in the new account.
+Note: Canada campaign paused until about Q1 2027 pending licensing and management decision (call 2026-11-27).
 
 ## T-005 · Review landing page draft and send comments or video
 Owner: Sam · Status: proposed · Agreed: call 2026-10-22
 Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
+
+## T-015 · Email Matthias the Index implementation artifact
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Needed to refresh and publish the Crypto Acceptance Index.
+Context: [[brain/site/content-plan]]
+Done when: Email sent to Matthias
+
+## T-016 · Send contract balances for Xchange360 and VIP 360
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Matthias needs to know the remaining value on each contract.
+Context: [[brain/business/profile]]
+Done when: Balances document sent (see vip360 T-012)
+
+## T-017 · Schedule follow-ups for 2026-12-03 and 2026-12-09
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Reconvene after the proposal.
+Context: [[brain/business/profile]]
+Done when: Invites sent
 
 ## Waiting on client
 
@@ -61,12 +80,32 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Data refreshes must flow to the page.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: live data refreshes on the front end.
+Note: publishing needs refreshed database data, an article rewrite and front-end integration; Sam to send the implementation artifact (call 2026-11-27, see T-015).
 
 ## T-010 · Confirm MiCA licence timing for Europe content
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+Note: Matthias said a MiCA licence is planned for 2027 (call 2026-12-02); exact timing still unconfirmed.
+
+## T-018 · Discuss marketing ownership and Ariya's role with management
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James has left; ownership unresolved.
+Context: [[brain/business/open-questions]]
+Done when: Outcome reported to Sam
+
+## T-019 · Review month-five content spreadsheet and send feedback
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Drafts ready; Estelle ready to start.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
+
+## T-020 · Find James's outreach system setup and code
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-12-02
+Why: Needed before any outreach automation is considered.
+Context: [[brain/business/open-questions]]
+Done when: Code location confirmed to Sam
 
 ## Done (last 30 days)
 

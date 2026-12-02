@@ -52,3 +52,6 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 - Meta spend split between warm and cold/broad audiences (call 2026-11-20)
 - Monthly operating expenses: client to restate once categories clarified (call 2026-11-20)
 - Woopra cookie expiry per browser unconfirmed (call 2026-11-20)
+- AOV "approximately $4,000" with revenue per session $19 looks inconsistent; currency not stated (AUD assumed, unconfirmed) (call 2026-11-27).
+- Whether customers must give details to access wiring diagrams and resources (call 2026-11-27).
+- Whether all accessory product-data issues are fixed (call 2026-11-27).

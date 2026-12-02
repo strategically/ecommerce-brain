@@ -27,3 +27,8 @@ _Facts only, each with source and date. Calls cover 2026-06-10 to 2026-11-06 (10
 - Site publishing: content as MDX in Git; Pages CMS replaced Keystatic from 2026-08-14 (calls 2026-06-10, 2026-08-13). Hosting runs on Railway (call 2026-10-22).
 - Tools named: Ahrefs, Search Console, Attio, Dench, Claude, Pages CMS (calls 2026-06-26, 2026-09-24, 2026-08-13).
 - A conference presence is planned for January with the sister company (call 2026-09-24).
+## Update 2026-11-27 and 2026-12-02
+- James Hickson has left; marketing and outreach ownership is unresolved (call 2026-11-27).
+- Market served: mainly high-risk businesses needing euro settlement, euro only for now; most clients come through personal connections; MiCA licence planned for 2027 per Matthias (calls 2026-11-27, 2026-12-02).
+- No sales representative; hiring may begin January 2027 (call 2026-11-27).
+- Content guardrail: do not promote custody, treasury or crypto-holding; focus on the business crypto-payment journey; custody and treasury pages removed from the website (call 2026-11-27).
