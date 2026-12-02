@@ -32,6 +32,18 @@ Owner: sam · Status: in-progress · Agreed: call 2026-10-27
 ## T-006 · Demand and keyword analysis for approved MCC verticals
 Owner: sam · Status: in-progress · Agreed: call 2026-09-17 (completion not confirmed)
 
+## T-012 · Send Adam remaining-contracts document and VIP 360 proposal
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Outputs and expected results; lead scoring or niche ICP.
+Context: [[brain/business/open-questions]]
+Done when: Sent before follow-up 2026-12-09
+
+## T-013 · Schedule follow-ups for 2026-12-03 and 2026-12-09
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Keep proposal on track.
+Context: [[brain/decisions]]
+Done when: Invites sent
+
 ## Waiting on client
 
 ## T-007 · Tone and language guidance to Estelle
@@ -48,6 +60,18 @@ Owner: Adam Nordin (VIP 360) · Status: waiting-on-client · Agreed: call 2026-0
 
 ## T-011 · Existing SEO assets (hub-and-spoke pages, calculators, competitor research)
 Owner: James Hickson (BLK Group) · Status: waiting-on-client · Agreed: call 2026-09-17 (not confirmed delivered)
+
+## T-014 · Discuss proposal with Faruk and management and confirm approach
+Owner: Adam and Matthias (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Use of remaining contract value.
+Context: [[brain/business/open-questions]]
+Done when: Approach confirmed
+
+## T-015 · Double-check crypto projects with Adam and Faruk
+Owner: Ariya Jheeta (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Scope of her marketing support.
+Context: [[brain/business/open-questions]]
+Done when: Answer to Sam
 
 ## Done (last 30 days)
 

@@ -13,7 +13,7 @@ Context: [[brain/site/page-inventory]]
 Done when: Test live in Round 42 with result read-out
 
 ## T-002 · Increase Cybertruck campaign budget toward about $100
-Owner: Sam · Status: proposed · Agreed: call 2026-11-19
+Owner: Sam · Status: done (proposed by extractor: budget at about $105 a day per call 2026-11-30) · Agreed: call 2026-11-19
 Why: Campaign running strongly; increase expected to add about 1.77 conversions.
 Context: [[brain/advertising/account-state]]
 Done when: Budget stepped up and logged
@@ -48,6 +48,30 @@ Why: Reconnect Friday 2026-11-27 to plan weekend activity.
 Context: [[brain/advertising/account-state]]
 Done when: Invite sent; weekend plan agreed
 
+## T-012 · Scale Cybertruck shopping campaign in steps toward $260
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: ROAS about 5.55 at $105 a day; Google suggests up to $260.
+Context: [[brain/advertising/account-state]]
+Done when: Budget stepped about $40 every two weeks (140, 180, 220, 260) with ROAS watched
+
+## T-013 · Trim weak Model 3 and Cybertruck campaigns
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Marginal or loss-making weeks; broad campaign stays on.
+Context: [[brain/advertising/account-state]]
+Done when: Weak campaigns reworked or paused; Pete informed
+
+## T-014 · Turn off extra Meta sale spend before sale ends
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30 (due 2026-11-30)
+Why: About $150 a day above normal; Pete ends sale at midnight.
+Context: [[brain/advertising/change-log]]
+Done when: Extra Meta sale spend stopped by 2026-11-30 (confirm done)
+
+## T-015 · Review next growth plan and "magic 30" target with Pete
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30 (due week of 2026-12-07)
+Why: Plan beyond the sale; meaning of "magic 30" not recorded.
+Context: [[brain/business/open-questions]]
+Done when: Plan and target agreed and recorded
+
 ## Waiting on client
 
 ## T-005 · Update site and send remaining campaign email Saturday
@@ -73,6 +97,18 @@ Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-23
 Why: Email Thursday evening or Friday, non-opener follow-up Fri-Sat; possible 25% single-SKU armor offer to Cybertruck owners.
 Context: [[brain/site/page-inventory]]
 Done when: Emails sent; armor promo decision made
+
+## T-016 · End sale at midnight 2026-11-30 and send final-chance emails
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30 (due 2026-11-30)
+Why: Pete will not extend the sale.
+Context: [[brain/decisions]]
+Done when: Sale ended and final-chance emails sent
+
+## T-017 · Evaluate viability of requested Rivian R2 armor areas
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: Customers asked for armor in other areas; R2 demand strong.
+Context: [[brain/business/profile]]
+Done when: Viable areas listed with go or no-go
 
 ## Done (last 30 days)
 

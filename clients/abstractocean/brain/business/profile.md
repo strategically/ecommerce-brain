@@ -67,3 +67,7 @@ _Facts only, each with source and date._
 - Armor roll bought for about $700 and sold for about $1,900 (call 2026-11-19)
 - Dormant customers seen as a bigger opportunity than VIPs (call 2026-11-19)
 - Competitors: Tapps announced 20% off; TestBros had no promotion yet (call 2026-11-16)
+
+## Market notes
+- Tesla raised the Cybertruck Beast price by $5,000 after a $10,000 rise about a month earlier and removed lease plans; Beast is the only Cybertruck model (call 2026-11-30).
+- Replacing Cybertruck revenue over the next 6 to 12 months is a priority; Rivian R2 accessories are the likeliest source (call 2026-11-30).

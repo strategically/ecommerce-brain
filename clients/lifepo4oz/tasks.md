@@ -30,6 +30,24 @@ Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
+## T-006 · Apply accessory product-data patch and correct specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Conflicting cycle-life and spec claims; Ernest approved.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Catalogue corrected
+
+## T-007 · Test new accessory product-page layout
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Clearer specs and support info; Ernest approved test.
+Context: [[brain/site/page-inventory]]
+Done when: Layout live and compared
+
+## T-008 · Send Ernest list of products needing accurate specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest to request supplier sheets.
+Context: [[brain/catalogue/feed-state]]
+Done when: List sent
+
 ## Waiting on client
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
@@ -37,6 +55,36 @@ Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20
 Why: Needed for the tracking build.
 Context: [[brain/site/page-inventory]]
 Done when: Items received by Sam
+
+## T-009 · Ask supplier for specification sheets
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Accurate specs.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Sheets received
+
+## T-010 · Compare chat counts across date ranges and check conversions
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Chat volume fell.
+Context: [[brain/site/page-inventory]]
+Done when: Figures sent to Sam
+
+## T-011 · Forward email about possible theme upgrade
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Theme options.
+Context: [[brain/site/page-inventory]]
+Done when: Email forwarded
+
+## T-012 · Provide Zoho quote figures if available
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Needed for attribution work.
+Context: [[brain/business/open-questions]]
+Done when: Figures received
+
+## T-013 · Get copycat-site details from contact and send to Sam and Agora Data Driven
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Two sites allegedly copied the site.
+Context: [[brain/site/page-inventory]]
+Done when: Details shared
 
 ## Done (last 30 days)
 

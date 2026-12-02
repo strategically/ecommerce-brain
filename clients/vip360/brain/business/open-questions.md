@@ -8,3 +8,5 @@
 - UK vape age-verification date (2026-10-29) and tobacco date (2027-01-01) were read aloud, not checked on the primary source (call 2026-10-27).
 - Which products or industries beyond acquiring will be written for, and when banking content starts (calls 2026-09-17, 2026-10-27).
 - Scope and fee of the 6-month engagement are not stated in any call.
+- Preferred growth approach: score Shopify businesses moving off-platform or niche ICP targeting (call 2026-12-02).
+- Whether the two contracts will merge and how remaining Xchange360 value is used (call 2026-12-02).
