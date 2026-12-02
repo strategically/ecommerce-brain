@@ -8,3 +8,5 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+- Sam cited about 1 to 1.5% of the market using crypto from the Index; sample size and basis not verified (call 2026-11-27).
+- Who owns Xchange360 marketing and outreach after James left (call 2026-11-27).

@@ -46,3 +46,4 @@ _Latest value first, with how it changed. Currency not stated unless marked AUD.
 - October freight-out 12,768, currency not stated (call 2026-11-20)
 - BMS for 4-to-8 configuration costs $289 (call 2026-11-20)
 - Freight recording: ShipIt automatic; Team Global Express offline pallets; Australia Post accessory freight to be recorded in Shopify (call 2026-11-20)
+- Accessory freight about $22.20; bus bar break-even ROAS 2.72 and recommended ROAS 3.53, calculated by Sam from shipping and gross margin (call 2026-11-27). Currency not stated.
