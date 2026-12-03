@@ -30,11 +30,35 @@ Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
+## T-006 · Send Ernest the list of products needing accurate specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Catalogue spec conflicts found; supplier sheets needed.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: List sent; corrected product data applied
+
+## T-007 · Cancel larger Matrixify plan after import
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: 500-metafield plan enabled for the import only.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Plan cancelled after import completes
+
 ## Waiting on client
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
 Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20
 Why: Needed for the tracking build.
+Context: [[brain/site/page-inventory]]
+Done when: Items received by Sam
+
+## T-008 · Request supplier specification sheets
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Needed to correct cycle-life and other specs.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Spec sheets received
+
+## T-009 · Review chat records, forward theme-upgrade email, supply Zoho quote figures, share copycat-site details
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Items Ernest agreed to provide.
 Context: [[brain/site/page-inventory]]
 Done when: Items received by Sam
 

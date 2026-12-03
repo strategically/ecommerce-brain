@@ -45,3 +45,7 @@ _Current structure and strategy as of the last call, 2026-11-09. Currency not st
 - Cybertruck budget moving from $65 toward about $100 (call 2026-11-19)
 - Black Friday VIP email: $851 attributed after about 6:00 PM send (call 2026-11-19)
 - Some orders lack Shopify attribution (full kit order, manual $2,300 order) (call 2026-11-19)
+
+## Update 2026-11-30
+- Cybertruck Shopping campaign budget $105 a day (was $80 the day before), planned stepping about +$40 every two weeks toward $260 (call 2026-11-30).
+- Extra Meta Black Friday spend (about $150 a day) stopped before the sale ended (call 2026-11-30).

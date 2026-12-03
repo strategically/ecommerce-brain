@@ -8,3 +8,4 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+- 2026-12-03: trading volume "5 to 15 trades a day, average around 200, occasional 2 to 3 million": no currency or unit stated (call 2026-12-03).

@@ -50,3 +50,7 @@ _Facts only, each with source and date. Currency not stated on most calls; confi
 - Shopify; Booster app for breadcrumbs and categories (calls 2025-05-15, 2025-07-09); Matrixify for bulk import and export (calls 2025-07-23, 2025-10-29); Merchant Center; Google Ads and Bing Ads; Simprosys feed app (spelling varies); Looker Studio URL-level tracking (call 2026-01-07); Woopra (reassess, call 2026-07-22); Stape server-side tracking planned (call 2026-04-01).
 - Shipping: unified freight integration with Echo Global and CH Robinson, Freightquote returns usable LTL rates (call 2026-05-29); legacy FedEx freight app to be deleted, UPS parcel app moved into the unified app (call 2026-05-29).
 - Attribute app / extraction workflow built by Sam (calls 2025-08-20, 2025-09-17, 2026-04-29).
+
+## Added 2026-12-03
+- Two full-time customer support staff prepare quotes and follow up with customers (call 2026-11-25).
+- Vestil product-information download leads are followed up manually by support, inconsistently (call 2026-11-25).

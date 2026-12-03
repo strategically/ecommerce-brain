@@ -26,3 +26,7 @@ _Facts from calls only. Page-level traffic numbers live in the database._
 ## Added from call 2026-11-20
 - Calculator-led traffic tested in prior 12 months reduced conversions; keep personal service central (call 2026-11-20)
 - Planned: click-to-call email capture with Woopra identify; tracked shipping-status page for draft-order customers (call 2026-11-20)
+
+## Added 2026-12-03
+- Lead forms now ask on-grid or off-grid (call 2026-11-27).
+- Resources page with wiring diagrams and videos in progress (call 2026-11-27).
