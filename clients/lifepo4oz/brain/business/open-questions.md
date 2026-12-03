@@ -52,3 +52,8 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 - Meta spend split between warm and cold/broad audiences (call 2026-11-20)
 - Monthly operating expenses: client to restate once categories clarified (call 2026-11-20)
 - Woopra cookie expiry per browser unconfirmed (call 2026-11-20)
+
+## Added from call 2026-11-27
+- Accessory freight estimate about $22.20, currency not stated (call 2026-11-27).
+- Currency of the revenue and AOV figures read out (call 2026-11-27).
+- Who owns monitoring of Meta chats (call 2026-11-27).

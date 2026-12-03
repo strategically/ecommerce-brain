@@ -30,6 +30,18 @@ Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
 
+## T-006 · Apply accessory product-data patch and recheck supplier specs
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Conflicting specs across the catalogue; Ernest approved the patch.
+Context: [[brain/catalogue/enrichment-rules]]
+Done when: Patch applied via Matrixify and specs rechecked
+
+## T-007 · Test new accessory product-page layout
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Accessory conversion about 1.25%; target about 2%.
+Context: [[brain/site/page-inventory]]
+Done when: Layout live on a test set with read-out
+
 ## Waiting on client
 
 ## T-005 · Woopra to resend tracking instructions, tag link and call-event report
@@ -37,6 +49,24 @@ Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20
 Why: Needed for the tracking build.
 Context: [[brain/site/page-inventory]]
 Done when: Items received by Sam
+
+## T-008 · Compare chat counts with earlier weeks and check converted chats
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Chat volume fell sharply.
+Context: [[brain/advertising/account-state]]
+Done when: Figures received
+
+## T-009 · Provide Zoho quote figures
+Owner: Ernest (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Needed for attribution and sales analysis.
+Context: [[brain/site/page-inventory]]
+Done when: Figures received
+
+## T-010 · Check whether the off-grid e-book can be a Meta lead resource
+Owner: Agora Data Driven · Status: proposed · Agreed: call 2026-11-27
+Why: Lead-generation offer idea.
+Context: [[brain/advertising/account-state]]
+Done when: Answer received
 
 ## Done (last 30 days)
 

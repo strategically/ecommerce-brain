@@ -29,12 +29,31 @@ Owner: Sam · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Canada is the first market; estimated about a day to build.
 Context: [[brain/advertising/account-state]]
 Done when: ad sets built in the new account.
+Update: Canada campaign paused until about Q1 2027 (call 2026-11-27).
 
 ## T-005 · Review landing page draft and send comments or video
 Owner: Sam · Status: proposed · Agreed: call 2026-10-22
 Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
+
+## T-010 · Email Matthias the acceptance-index implementation artifact and content spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for it by email.
+Context: [[calls/2026-11-27]]
+Done when: Email sent
+
+## T-011 · Set up the Index on a hosting URL, load data, hand over access
+Owner: Sam · Status: proposed · Agreed: call 2026-12-03
+Why: Reviewable version needed while launch approval is pending.
+Context: [[calls/2026-12-03]]
+Done when: URL live with data and access handed over (hosting choice open; see escalations)
+
+## T-012 · Send materials for the VIP team
+Owner: Sam · Status: proposed · Agreed: call 2026-12-03
+Why: Matthias waiting on them.
+Context: [[calls/2026-12-03]]
+Done when: Materials sent
 
 ## Waiting on client
 
@@ -67,6 +86,36 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-013 · Complete outstanding Index changes and prepare for publication
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-12-03
+Why: Changes not yet made.
+Context: [[calls/2026-12-03]]
+Done when: Index ready to publish
+
+## T-014 · Share the finished Index with management to assess launch options
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-12-03
+Why: Launch lacks approval.
+Context: [[calls/2026-12-03]]
+Done when: Management view reported
+
+## T-015 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: New articles and six refreshes ready.
+Context: [[calls/2026-11-27]]
+Done when: Feedback received
+
+## T-016 · Discuss marketing ownership and Ariya's role with management and report back
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James has left.
+Context: [[calls/2026-11-27]]
+Done when: Decision reported
+
+## T-017 · Locate James's outreach system code
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Possible basis for automated outreach.
+Context: [[calls/2026-12-02]]
+Done when: Status and code location reported
 
 ## Done (last 30 days)
 

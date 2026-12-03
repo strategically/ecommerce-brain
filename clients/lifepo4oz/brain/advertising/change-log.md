@@ -42,3 +42,5 @@ _Newest first. Currency not stated unless marked AUD._
 | 2025-08-29 | Ad traffic routed to simplified kit landing page for a 7-day test | call 2025-08-29 |
 | 2025-08-22 | Meta kit campaigns and 30-day retargeting (about 3 impressions per user per week cap) set up; "system" keyword added | call 2025-08-22 |
 | 2025-08-01 | Google Ads double-count fixed: duplicate order tag and second GTM container removed | call 2025-08-01 |
+
+- 2026-11-27: Accessory Google Ads campaigns restructured with hero products ring-fenced (call 2026-11-27)

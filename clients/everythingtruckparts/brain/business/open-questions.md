@@ -54,3 +54,8 @@ _Unresolved items, and conflicting or garbled figures flagged for review rather 
 - Organic revenue decline needs investigation (call 2026-11-10).
 - Shipping blocks ("cannot ship to this location"): specific addresses or regions? (call 2026-03-26).
 - Brand drop-down filter missing on search results: recent app update? (call 2025-10-28).
+
+## Added from call 2026-11-24
+- $100,000 monthly online revenue goal (call 2026-11-24) against roughly $50,000 restructure figure (call 2026-11-10).
+- Spend split in the summary (Google about $1,500 and Bing about $620) does not add to the $2,001 total (call 2026-11-24).
+- Whether the selected SKU appears on kit orders (call 2026-11-24).

@@ -8,3 +8,9 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+
+## Added from calls 2026-11-27 and 2026-12-03
+- Who owns Xchange360 marketing and sales follow-up (call 2026-11-27).
+- Railway or Netlify for the Index, given the reported Railway compromise (call 2026-12-03).
+- Trade volumes "5 to 15 a day, averaging 200, sometimes 2 to 3 million": currency and units not stated (call 2026-12-03).
+- Whether management approves launching the Index and under which brand (call 2026-12-03).
