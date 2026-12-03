@@ -51,3 +51,7 @@ _Facts only, each with source and date. Currency not stated unless marked AUD._
 - Typical customers include people replacing lead-acid batteries; personal service and direct conversations drive buying (call 2026-11-20)
 - Large draft orders preferred paid by bank transfer to save payment fees (call 2026-11-20)
 - Draft orders are 63% of revenue (call 2026-11-20)
+
+## Added from call 2026-11-27
+- An AI chat system handles the site chat, introduced because human replies took hours or never came (Ernest, call 2026-11-27).
+- Agora Data Driven runs lead generation and forms; it was on the 2026-11-27 call (call 2026-11-27).

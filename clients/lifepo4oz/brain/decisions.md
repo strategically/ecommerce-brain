@@ -52,3 +52,7 @@
 | 2026-11-20 | Keep personal service/direct conversations as primary sales focus, not calculator | Calculator-led traffic reduced conversions | call 2026-11-20 | |
 | 2026-11-20 | Increase traffic rather than wait for attribution fix; prioritise larger deals | Attribution gaps unlikely to resolve soon | call 2026-11-20 | |
 | 2026-11-20 | Email capture before phone number display, with Woopra identify | 63 anonymous calls lost attribution | call 2026-11-20 | |
+| 2026-11-27 | Fix incorrect accessory product data now with the uploaded patch; Matrixify 500-metafield plan for the import, cancel afterwards | Conflicting specs across the catalogue | call 2026-11-27 | |
+| 2026-11-27 | Click-to-reveal phone number tied to UTMs, no email at the click. Supersedes 2026-11-20 email gate | Avoid blocking callers while keeping campaign attribution | call 2026-11-27 | |
+| 2026-11-27 | Try the proposed accessory product-page layout (specs, compatibility, price and stock, add to cart, support, warranty, related products) | Clearer specifications and support | call 2026-11-27 | |
+| 2026-11-27 | Fix the Black Friday stacked-discount issue, then assess before a broader traffic decision. Holds the 2026-11-20 traffic decision | Discount effectively 50% | call 2026-11-27 | |

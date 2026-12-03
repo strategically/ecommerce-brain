@@ -52,3 +52,9 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 - Meta spend split between warm and cold/broad audiences (call 2026-11-20)
 - Monthly operating expenses: client to restate once categories clarified (call 2026-11-20)
 - Woopra cookie expiry per browser unconfirmed (call 2026-11-20)
+
+## Added from call 2026-11-27
+- Orders and margin affected by the stacked Black Friday discount (call 2026-11-27)
+- How many live chats converted in earlier weeks; Ernest to check (call 2026-11-27)
+- Whether customers must give details to access wiring diagrams and resources (call 2026-11-27)
+- Whether two other sites copied the LiFePO4 OZ site; details unconfirmed (call 2026-11-27)

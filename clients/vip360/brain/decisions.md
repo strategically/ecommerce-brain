@@ -9,3 +9,4 @@
 | 2026-10-27 | Use the VIP 360 brand; write about regulation, payments and consumer impact, not high-risk promotion | Visa and Mastercard principal membership application | call 2026-10-27 | |
 | 2026-10-27 | MCC lookup hub with reference-only pages and "higher scrutiny" wording for now | Catch merchants at a moment of platform change without implying approval | call 2026-10-27 | |
 | 2026-10-27 | Shopify-switching reframe of the processor article | Existing merchants forced to move are the target | call 2026-10-27 | |
+| 2026-12-02 | Publish first articles generic now; revisit with compliance next week, then make content more specific and opinionated; Ariya supports insights, articles, LinkedIn | Compliance reviewer on leave; differentiation | call 2026-12-02 | |

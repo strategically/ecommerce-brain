@@ -8,3 +8,6 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+- Who owns Xchange360 marketing and outreach after James left; whether Ariya covers it (calls 2026-11-27, 2026-12-02).
+- How remaining contract value is used if Xchange360 pauses; no balances stated (call 2026-12-02).
+- Acceptance index publication needs refreshed database data, an article rewrite and front-end integration (call 2026-11-27).
