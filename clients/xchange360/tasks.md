@@ -28,13 +28,19 @@ Done when: email sent.
 Owner: Sam · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Canada is the first market; estimated about a day to build.
 Context: [[brain/advertising/account-state]]
-Done when: ad sets built in the new account.
+Done when: ad sets built in the new account. Update (calls 2026-11-27, 2026-12-02): Canada campaign paused until about Q1 2027 pending licensing and management decision; see escalations.
 
 ## T-005 · Review landing page draft and send comments or video
 Owner: Sam · Status: proposed · Agreed: call 2026-10-22
 Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
+
+## T-015 · Email Matthias the month-five content spreadsheet link and the acceptance-index implementation artifact
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for the link by email; index needs refreshed data, article rewrite and front-end integration.
+Context: [[calls/2026-11-27]]
+Done when: Email sent
 
 ## Waiting on client
 
@@ -67,6 +73,18 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-016 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: Draft articles and six refreshes are ready.
+Context: [[calls/2026-11-27]]
+Done when: Feedback received
+
+## T-017 · Discuss marketing ownership and Ariya's role internally; report back
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-11-27
+Why: James left; ownership unresolved.
+Context: [[calls/2026-11-27]]
+Done when: Decision received
 
 ## Done (last 30 days)
 

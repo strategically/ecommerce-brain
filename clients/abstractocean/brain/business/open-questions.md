@@ -77,3 +77,6 @@ _To confirm with the client. Conflicting, garbled or unlabelled figures are list
 - How much AOV lift comes from PDP tools versus Google (call 2026-11-16)
 - Call 2026-11-23: Google-reported conversion value $19,377 versus about $10,848 read out for the same week; Sam said the gap is odd and one large PMax PPF order may be misdated (call 2026-11-23).
 - Call 2026-11-23: summary shows spend of "$38,000" against revenue of about $17,000; likely garbled, currency and period unconfirmed (call 2026-11-23).
+- Call 2026-11-30: what Sam's "magic 30" (and "35") target means; not defined on the call (call 2026-11-30).
+- Call 2026-11-30: Fyxer summary shows a "restockout" rate of 2.6% that is unclear; not recorded as a fact (call 2026-11-30).
+- Call 2026-11-30: whether the 20% price cut explains the screens uplift; whether there is room for a further price test (call 2026-11-30).

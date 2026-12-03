@@ -26,3 +26,8 @@ _Facts from calls only. Page-level traffic numbers live in the database._
 ## Added from call 2026-11-20
 - Calculator-led traffic tested in prior 12 months reduced conversions; keep personal service central (call 2026-11-20)
 - Planned: click-to-call email capture with Woopra identify; tracked shipping-status page for draft-order customers (call 2026-11-20)
+
+## Added from call 2026-11-27
+- Accessory product-page layout approved to trial: short specifications, compatibility, price and stock, add to cart, support contact, warranty, related products (call 2026-11-27).
+- A resources page with wiring diagrams and videos is being built; some resources already on the site (call 2026-11-27).
+- Phone number to be revealed on click and tied to UTMs without an email gate (call 2026-11-27).
