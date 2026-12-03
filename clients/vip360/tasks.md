@@ -6,6 +6,24 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
+## T-012 · Send Adam the remaining-contract balances and a VIP 360 proposal
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Adam wants outputs and expected results; Sam to include a lead-scoring (off-platform Shopify) option and an outreach framework.
+Context: [[calls/2026-12-02]]
+Done when: Document and proposal emailed (draft only; Sam sends)
+
+## T-013 · Schedule 2026-12-03 and 2026-12-09 follow-ups
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Index catch-up with Matthias and a proposal review with Ariya, Adam and Matthias.
+Context: [[calls/2026-12-02]]
+Done when: Invites sent
+
+## T-014 · Upload first articles to the CMS
+Owner: Estelle (name garbled) · Status: proposed · Agreed: call 2026-12-02
+Why: CMS and blog categories are confirmed working.
+Context: [[brain/site/page-inventory]]
+Done when: First articles live
+
 ## T-001 · Update MCC document with competitor wording
 Owner: sam · Status: in-progress · Agreed: call 2026-10-27
 Why: choose compliant "higher scrutiny" style language for MCC content
@@ -33,6 +51,18 @@ Owner: sam · Status: in-progress · Agreed: call 2026-10-27
 Owner: sam · Status: in-progress · Agreed: call 2026-09-17 (completion not confirmed)
 
 ## Waiting on client
+
+## T-015 · Discuss Sam's proposal with Faruq and management and confirm approach
+Owner: Adam Nordin and Matthias Georgiou · Status: waiting-on-client · Agreed: call 2026-12-02
+Why: Management approval needed before using Xchange360 contract value for VIP 360.
+Context: [[calls/2026-12-02]]
+Done when: Approach confirmed to Sam
+
+## T-016 · Confirm crypto-project scope with Adam and Faruq
+Owner: Ariya Jheeta (VIP 360) · Status: waiting-on-client · Agreed: call 2026-12-02
+Why: Unclear whether Ariya covers the crypto sites.
+Context: [[calls/2026-12-02]]
+Done when: Scope confirmed
 
 ## T-007 · Tone and language guidance to Estelle
 Owner: Ariya Jheeta (VIP 360) · Status: waiting-on-client · Agreed: call 2026-10-27 (due 2026-10-28)

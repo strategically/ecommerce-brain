@@ -23,6 +23,13 @@ _Facts only, each with source and date. Calls cover 2026-06-10 to 2026-11-06 (10
 - Matthias Georgiou (Xchange360): day-to-day contact; owns the website, CMS, Google Ads account setup and landing page build (calls 2026-08-13, 2026-10-22).
 - Elena Drakou (BLK Group): attends some content and strategy calls (calls 2026-08-13, 2026-09-24).
 
+- James Hickson (BLK Group) has left the company; marketing ownership is unresolved and December outreach is switched off (calls 2026-11-27, 2026-12-02).
+- No sales representative; hiring may begin January 2027 (call 2026-11-27).
+- Ariya Jheeta (VIP 360, UK) is expected to take on marketing across both companies and help with website updates; Matthias is leading a new platform launch targeted for year-end (call 2026-12-02).
+- Canada marketing campaign is paused until about Q1 2027, pending licensing and a management decision (call 2026-11-27). MiCA licensing is planned for 2027 and would allow broader European marketing (call 2026-12-02).
+- Target market is narrow: mainly high-risk businesses (for example online gaming) needing euro settlement; euro settlement is the only settlement offered (call 2026-11-27).
+- Content boundary: do not promote custody, treasury or holding crypto; some custody pages were removed from the site (call 2026-11-27).
+
 ## Tools and channels
 - Site publishing: content as MDX in Git; Pages CMS replaced Keystatic from 2026-08-14 (calls 2026-06-10, 2026-08-13). Hosting runs on Railway (call 2026-10-22).
 - Tools named: Ahrefs, Search Console, Attio, Dench, Claude, Pages CMS (calls 2026-06-26, 2026-09-24, 2026-08-13).

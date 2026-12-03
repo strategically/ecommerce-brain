@@ -84,3 +84,5 @@ _Chronological. Later rows that supersede earlier ones say so. "Decision" is wha
 | 2026-11-16 | Hold PPF budget for seven days | Two increases made within a week | call 2026-11-16 | |
 | 2026-11-16 | Launch VIP Black Friday on downturn or competitor promos; public sale tentatively Nov 21-22 | Margins favour delay | call 2026-11-16 | |
 | 2026-11-19 | Cybertruck budget toward about $100 | Strong campaign, about $3 extra per conversion | call 2026-11-19 | |
+| 2026-11-30 | End the sale at midnight without extension; stop extra $150 a day Meta sale spend before close | Pete dislikes extending sales; Meta sale spend not needed after email send | call 2026-11-30 | |
+| 2026-11-30 | Scale Cybertruck shopping budget from about $105 a day by about $40 every two weeks toward $260; trim weak Model 3 and Cybertruck campaigns | Best-performing campaign; trim break-even and loss-making weeks | call 2026-11-30 | |

@@ -6,3 +6,4 @@
 - Planned: MCC lookup hub with a search bar linking to one explanatory page per code, with 50 to 100 templated pages possible (call 2026-10-27).
 - First batch in review: includes the "switching payment processors" checklist article, reframed to switching from Shopify (call 2026-10-27).
 - Content calendar: see the Month 1 plan referenced on the 2026-10-27 call; not in the brain yet.
+- CMS and blog categorisation confirmed working; first articles ready to upload (call 2026-12-02).
