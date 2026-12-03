@@ -54,3 +54,4 @@ _Newest first. Currency not stated on most calls (the 2025-10-22 call used pound
 | 2025-05-14 | YouTube budget cut to $30/day; PMax consolidation to a single campaign planned; Facebook $6,000 to $2,000 with $4,000 to Google proposed as a two-week test | call 2025-05-14 |
 - 2026-11-15: PPF budget increase (second in a week); 3Y Broad raised $40/day to $280 (call 2026-11-16)
 - Ads to be activated Sat 2026-11-21 after site rebrand (call 2026-11-19)
+- 2026-11-30: Cybertruck shopping budget $105 a day, step plan 140, 180, 220, 260 every two weeks; extra $150 a day Meta sale spend switched off at sale end; Model 3 and weak Cybertruck campaigns to be trimmed (call 2026-11-30)

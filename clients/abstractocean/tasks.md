@@ -12,23 +12,11 @@ Why: 72% of mobile visitors never see the add-ons widget.
 Context: [[brain/site/page-inventory]]
 Done when: Test live in Round 42 with result read-out
 
-## T-002 · Increase Cybertruck campaign budget toward about $100
-Owner: Sam · Status: proposed · Agreed: call 2026-11-19
-Why: Campaign running strongly; increase expected to add about 1.77 conversions.
-Context: [[brain/advertising/account-state]]
-Done when: Budget stepped up and logged
-
 ## T-003 · Activate ads and issue release notes after rebrand
 Owner: Sam · Status: proposed · Agreed: call 2026-11-19
 Why: Site rebrand goes live Sat 12:00 Central.
 Context: [[brain/advertising/account-state]]
 Done when: Ads on after rebrand; release notes sent
-
-## T-004 · Confirm Meta and Google readiness for Black Friday
-Owner: Sam · Status: proposed · Agreed: call 2026-11-16
-Why: Meta ready; Google prep to finish the day of the call.
-Context: [[brain/advertising/account-state]]
-Done when: Campaigns ready to switch on at promotion launch
 
 ## T-008 · Investigate Stape 404s and credit usage
 Owner: Sam · Status: proposed · Agreed: call 2026-11-23
@@ -47,6 +35,30 @@ Owner: Sam · Status: proposed · Agreed: call 2026-11-23
 Why: Reconnect Friday 2026-11-27 to plan weekend activity.
 Context: [[brain/advertising/account-state]]
 Done when: Invite sent; weekend plan agreed
+
+## T-012 · Scale Cybertruck shopping budget about $40 every two weeks toward $260
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Shopping ROAS strong at $105 a day; Google recommends 260. Supersedes T-002 target of about $100.
+Context: [[brain/advertising/account-state]]
+Done when: Steps 140, 180, 220, 260 made and logged
+
+## T-013 · Turn off extra $150 a day Meta sale spend
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Sale ends midnight 30 Nov.
+Context: [[brain/advertising/account-state]]
+Done when: Extra Meta spend off and logged
+
+## T-014 · Trim weak Model 3 and Cybertruck campaigns
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Break-even to loss-making weeks; keep broad and shopping.
+Context: [[brain/advertising/account-state]]
+Done when: Campaigns trimmed after Pete is notified
+
+## T-015 · Review next growth plan and "magic 30" target
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Agreed for next week with Pete.
+Context: [[brain/business/targets]]
+Done when: Plan reviewed and target defined
 
 ## Waiting on client
 
@@ -74,9 +86,31 @@ Why: Email Thursday evening or Friday, non-opener follow-up Fri-Sat; possible 25
 Context: [[brain/site/page-inventory]]
 Done when: Emails sent; armor promo decision made
 
+## T-016 · End the sale at midnight and send final-chance emails
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: No extension.
+Context: [[brain/site/page-inventory]]
+Done when: Sale ended and emails sent
+
+## T-017 · Evaluate viability of armor for requested vehicle areas
+Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-30
+Why: Customers asked for armor in other areas.
+Context: [[brain/business/profile]]
+Done when: Viability decided
+
 ## Done (last 30 days)
 
-_None yet._
+## T-004 · Confirm Meta and Google readiness for Black Friday
+Owner: Sam · Status: done · Agreed: call 2026-11-16
+Why: Meta ready; Google prep to finish the day of the call.
+Context: [[brain/advertising/account-state]]
+Done when: Campaigns ready to switch on at promotion launch
+
+## T-002 · Increase Cybertruck campaign budget toward about $100
+Owner: Sam · Status: done · Agreed: call 2026-11-19
+Why: Campaign running strongly; increase expected to add about 1.77 conversions.
+Context: [[brain/advertising/account-state]]
+Done when: Budget stepped up and logged
 
 <!-- Task format:
 ## T-001 · Title

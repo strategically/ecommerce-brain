@@ -32,6 +32,18 @@ Owner: sam · Status: in-progress · Agreed: call 2026-10-27
 ## T-006 · Demand and keyword analysis for approved MCC verticals
 Owner: sam · Status: in-progress · Agreed: call 2026-09-17 (completion not confirmed)
 
+## T-012 · Send remaining contract balances and VIP 360 proposal
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Adam wants outputs and expected results; reconvene Wed 9 Dec.
+Context: [[brain/business/open-questions]]
+Done when: Document and proposal sent to Adam and Matthias
+
+## T-013 · Hold follow-ups on 3 Dec and Wed 9 Dec
+Owner: Sam · Status: proposed · Agreed: call 2026-12-02
+Why: Review proposal and progress with the client.
+Context: [[brain/business/open-questions]]
+Done when: Invites sent and meetings held
+
 ## Waiting on client
 
 ## T-007 · Tone and language guidance to Estelle
@@ -48,6 +60,24 @@ Owner: Adam Nordin (VIP 360) · Status: waiting-on-client · Agreed: call 2026-0
 
 ## T-011 · Existing SEO assets (hub-and-spoke pages, calculators, competitor research)
 Owner: James Hickson (BLK Group) · Status: waiting-on-client · Agreed: call 2026-09-17 (not confirmed delivered)
+
+## T-014 · Discuss Sam's proposal with Faruk and management and confirm preferred approach
+Owner: Adam and Matthias (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Management approval needed for contract use.
+Context: [[brain/business/open-questions]]
+Done when: Approach confirmed
+
+## T-015 · Double-check the crypto projects with Adam and Faruk
+Owner: Ariya (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Unsure which sites she supports.
+Context: [[brain/business/profile]]
+Done when: Scope confirmed
+
+## T-016 · Locate James's outreach system code
+Owner: Matthias (client) · Status: proposed · Agreed: call 2026-12-02
+Why: Possible base for automated outreach.
+Context: [[brain/business/profile]]
+Done when: Status and code location reported
 
 ## Done (last 30 days)
 

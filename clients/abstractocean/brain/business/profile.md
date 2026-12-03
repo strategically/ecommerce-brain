@@ -67,3 +67,9 @@ _Facts only, each with source and date._
 - Armor roll bought for about $700 and sold for about $1,900 (call 2026-11-19)
 - Dormant customers seen as a bigger opportunity than VIPs (call 2026-11-19)
 - Competitors: Tapps announced 20% off; TestBros had no promotion yet (call 2026-11-16)
+
+## Added from call 2026-11-30
+- Tesla sells one Cybertruck model, the most expensive; price up $5,000 after a $10,000 rise about a month earlier; lease plans removed (call 2026-11-30)
+- Replacing Cybertruck revenue over the next 6 to 12 months is the main strategic priority; Rivian R2 accessories are the main candidate (call 2026-11-30)
+- Rivian R2 accessories take a long time to develop per product; Pete's time is the limit (call 2026-11-30)
+- A gift card programme is in place and expected to drive repeat visits (call 2026-11-30)

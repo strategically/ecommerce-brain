@@ -36,3 +36,8 @@ _As of the latest call (2026-11-11). Qualitative only; numbers are in the databa
 - Woopra 90-day first-touch: direct 54%, Google CPC 26%, organic 19%, Meta 1%; 120-day vs 30-day window added only about $3,000 (call 2026-11-20)
 - Google Ads offline uploads include 28 paid drafts; campaign 1581 shows 1.54x ROAS, possibly understated (call 2026-11-20)
 - Google optimises on flat lead values, understating sales performance (call 2026-11-20)
+
+## Added from call 2026-11-27
+- Google Ads accessory campaigns restructured: strong "hero" products split out with a ring-fenced budget (call 2026-11-27)
+- Meta ad account 5579 is the original active account; a duplicate account, believed to result from a hack, is shut down and held as a reserve (call 2026-11-27)
+- Meta chats are meant to enter Zoho as leads; no clear owner monitors them on the sales side (call 2026-11-27)
