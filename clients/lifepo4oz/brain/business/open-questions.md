@@ -52,3 +52,5 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 - Meta spend split between warm and cold/broad audiences (call 2026-11-20)
 - Monthly operating expenses: client to restate once categories clarified (call 2026-11-20)
 - Woopra cookie expiry per browser unconfirmed (call 2026-11-20)
+- Two other websites allegedly copied the site; details from Fiona unconfirmed (call 2026-11-27).
+- Whether wiring diagrams and resources should require customer details (call 2026-11-27).

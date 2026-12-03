@@ -9,3 +9,5 @@
 | 2026-10-27 | Use the VIP 360 brand; write about regulation, payments and consumer impact, not high-risk promotion | Visa and Mastercard principal membership application | call 2026-10-27 | |
 | 2026-10-27 | MCC lookup hub with reference-only pages and "higher scrutiny" wording for now | Catch merchants at a moment of platform change without implying approval | call 2026-10-27 | |
 | 2026-10-27 | Shopify-switching reframe of the processor article | Existing merchants forced to move are the target | call 2026-10-27 | |
+| 2026-12-02 | Publish first articles generic, revisit compliance concerns when Zafira returns; content should gain a distinct angle over time | Avoid delay during compliance leave | call 2026-12-02 | |
+| 2026-12-02 | VIP 360 is the immediate marketing priority; remaining Xchange360 contract value use pending management approval | Xchange360 outreach paused | call 2026-12-02 | |

@@ -27,3 +27,8 @@ _Facts only, each with source and date. Calls cover 2026-06-10 to 2026-11-06 (10
 - Site publishing: content as MDX in Git; Pages CMS replaced Keystatic from 2026-08-14 (calls 2026-06-10, 2026-08-13). Hosting runs on Railway (call 2026-10-22).
 - Tools named: Ahrefs, Search Console, Attio, Dench, Claude, Pages CMS (calls 2026-06-26, 2026-09-24, 2026-08-13).
 - A conference presence is planned for January with the sister company (call 2026-09-24).
+
+## Added 2026-12-03
+- Narrow market: mainly high-risk businesses needing euro settlement; most clients via personal connections; website produced one small-volume client (call 2026-11-27).
+- No marketing owner or salesperson after James left; salesperson hiring may begin January 2027 (calls 2026-11-27, 2026-12-03).
+- Replacement platform targets launch around the 2026 holidays (call 2026-12-03).
