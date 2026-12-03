@@ -54,3 +54,4 @@ _Unresolved items, and conflicting or garbled figures flagged for review rather 
 - Organic revenue decline needs investigation (call 2026-11-10).
 - Shipping blocks ("cannot ship to this location"): specific addresses or regions? (call 2026-03-26).
 - Brand drop-down filter missing on search results: recent app update? (call 2025-10-28).
+- Google (about $1,500) and Bing (about $620) spend do not add to the $2,001 total quoted on call 2026-11-24 (call 2026-11-24).
