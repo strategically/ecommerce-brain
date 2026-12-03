@@ -52,3 +52,4 @@
 | 2026-11-20 | Keep personal service/direct conversations as primary sales focus, not calculator | Calculator-led traffic reduced conversions | call 2026-11-20 | |
 | 2026-11-20 | Increase traffic rather than wait for attribution fix; prioritise larger deals | Attribution gaps unlikely to resolve soon | call 2026-11-20 | |
 | 2026-11-20 | Email capture before phone number display, with Woopra identify | 63 anonymous calls lost attribution | call 2026-11-20 | |
+| 2026-11-27 | Fix accessory product data with the patch now, assess before wider traffic decision; Matrixify 500-metafield plan for the import then cancel; try new product-page layout; phone number click-to-reveal tracking tied to UTMs without email. Supersedes the 2026-11-20 email-before-phone decision | Correct data first; lower friction | call 2026-11-27 | |
