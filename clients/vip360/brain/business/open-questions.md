@@ -8,3 +8,5 @@
 - UK vape age-verification date (2026-10-29) and tobacco date (2027-01-01) were read aloud, not checked on the primary source (call 2026-10-27).
 - Which products or industries beyond acquiring will be written for, and when banking content starts (calls 2026-09-17, 2026-10-27).
 - Scope and fee of the 6-month engagement are not stated in any call.
+- Strategy to prioritise for VIP 360 outreach: score Shopify businesses moving off-platform, or niche-specific ICP; both are options, none chosen (call 2026-12-02).
+- How remaining Xchange360 contract value is applied to VIP 360, and whether contracts merge (call 2026-12-02).

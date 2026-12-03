@@ -6,6 +6,18 @@ Status: `proposed` -> `approved` -> `in-progress` -> `done` (or `waiting-on-clie
 
 ## Active
 
+## T-015 · Email Matthias the Index implementation artifact and the content spreadsheet link
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for the link by email and for what his team needs to refresh the Index.
+Context: [[calls/2026-11-27]]
+Done when: Email sent
+
+## T-016 · Schedule follow-up with Matthias and Aria
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias will report back on marketing ownership; follow-ups 2026-12-03 (Index) and 2026-12-09 set on 2026-12-02.
+Context: [[calls/2026-11-27]]
+Done when: Invites sent
+
 ## T-001 · Expand Crypto Acceptance Index to 8 to 10 markets
 Owner: Sam · Status: proposed · Agreed: call 2026-11-06
 Why: Index is the main link-building asset.
@@ -38,9 +50,27 @@ Done when: feedback sent to Matthias.
 
 ## Waiting on client
 
+## T-017 · Discuss marketing ownership and Aria's role with management
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James left; marketing ownership unresolved.
+Context: [[brain/business/profile]]
+Done when: Answer reported to Sam
+
+## T-018 · Review Sam's month-five content spreadsheet
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Month five has new articles and six refreshes.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
+
+## T-019 · Find the code and setup of James's outreach system
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-12-02
+Why: Possible base for automated outreach; Matthias to ask the developer who helped set it up.
+Context: [[brain/business/profile]]
+Done when: Status and code location reported to Sam
+
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
-Why: Ads cannot run without billing.
+Why: Ads cannot run without billing. Call 2026-11-27: Canada campaign paused until about Q1 2027 pending licensing and management decision.
 Context: [[brain/advertising/account-state]]
 Done when: admin access granted.
 
@@ -58,13 +88,13 @@ Done when: ideas received.
 
 ## T-009 · Integrate Index API into the front end
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
-Why: Data refreshes must flow to the page.
+Why: Data refreshes must flow to the page. Call 2026-11-27: needs refreshed database data, an article rewrite and front-end integration; Sam to send an implementation artifact (T-015).
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: live data refreshes on the front end.
 
 ## T-010 · Confirm MiCA licence timing for Europe content
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
-Why: Europe content and Index inclusion depend on it.
+Why: Europe content and Index inclusion depend on it. Call 2026-12-02: MiCA licensing planned for 2027; exact date not given.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
 

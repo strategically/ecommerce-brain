@@ -8,3 +8,5 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+- Whether Xchange360 will continue the content programme and the Canada campaign after James's exit (call 2026-11-27).
+- Earlier outreach tooling was described as possibly Apollo, built with a developer; unconfirmed (call 2026-11-27).

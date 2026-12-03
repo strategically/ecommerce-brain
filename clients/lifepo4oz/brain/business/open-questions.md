@@ -52,3 +52,5 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 - Meta spend split between warm and cold/broad audiences (call 2026-11-20)
 - Monthly operating expenses: client to restate once categories clarified (call 2026-11-20)
 - Woopra cookie expiry per browser unconfirmed (call 2026-11-20)
+- Whether free resources (wiring diagrams, videos) should be gated behind contact details, and whether to use them as a Meta lead offer (call 2026-11-27).
+- Why live chat volume fell and how many chats converted (call 2026-11-27).

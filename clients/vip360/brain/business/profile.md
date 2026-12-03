@@ -11,3 +11,7 @@ _Facts only, each with source and date._
 - Contacts: Faruq Ismail (VIP 360), Adam Nordin (VIP 360, acquiring), Ariya Jheeta (VIP 360, day-to-day content and research), James Hickson (BLK Group, sponsor), Elena Drakou (BLK Group, attended 2026-09-17) (calls 2026-09-17, 2026-10-27).
 - Strategically side: Sam Franklin, Estelle Nagel (copywriter) (call 2026-10-27).
 - Engagement: content and SEO, about 15 pieces a month proposed, 6 months with a 3-month review (call 2026-09-17). Signed scope not confirmed in calls.
+- Ariya Jheeta now covers marketing across VIP 360 and Xchange360 and supports the website; she will learn website uploads from Matthias Georgiou (Xchange360). Faruq wants her helping with Alpha transfers, VIP 360 and the UK regulated banking sites; crypto-project scope unconfirmed (call 2026-12-02).
+- Conference: ICE Barcelona in mid-January; Adam Nordin and a sales colleague attending; Ariya preparing LinkedIn posts (call 2026-12-02).
+- VIP 360 sales currently run cold outreach to merchants (call 2026-12-02).
+- Compliance reviewer (name garbled on the call) is on annual leave until about the week of 2026-12-07 (call 2026-12-02).
