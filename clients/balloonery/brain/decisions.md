@@ -29,3 +29,7 @@ _Chronological. Later rows that supersede earlier ones say so._
 | 2026-11-19 | Re-enable historically successful Chicago activity | Rebuild transaction volume | call 2026-11-19 | |
 | 2026-11-19 | Collection pages get occasion filters, indexable collections, larger images; Live Product Options stay dynamic; internal capitalised metadata hidden | Page and data hygiene | call 2026-11-19 | |
 | 2026-11-19 | Shawn builds a dynamic cost model (revenue, marketing, COGS, labour, shipping, fixed costs) | Scenario planning | call 2026-11-19 | |
+| 2026-12-03 | Improve site and journey before changing or scaling campaigns | Performance fairly consistent across markets | call 2026-12-03 | |
+| 2026-12-03 | Granular location pages for Toronto, Chicago and New York areas, not Houston | Distinct local areas | call 2026-12-03 | |
+| 2026-12-03 | Social retargeting for anniversary buyers and recent visitors | Complements anniversary email | call 2026-12-03 | |
+| 2026-12-03 | US-wide decor with after-order partner sourcing not pursued; drops the 2026-11-19 readiness action | Logistics, delivery fees and margin | call 2026-12-03 | |

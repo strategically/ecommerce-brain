@@ -26,3 +26,9 @@ _Margins, fees, break-even. Source and date on every line. Period performance (r
 - Google conversion count is considered by Shawn to overstate new customers (call 2026-07-30). Google conversions and Shopify orders not reconciled (call 2026-07-30).
 - Balloonery moves away from ROAS as the target given to Google; internal reporting stays in ROAS terms (call 2026-08-25).
 - Cost model: Shawn to build a dynamic model (revenue, marketing, COGS, labour, shipping, fixed costs) with revenue, product-mix, city-spend and cost-sensitivity scenarios (call 2026-11-19).
+
+## Margin position (Toronto only)
+- Variable cost including labour is close to 75% of sales, gross margin about 25%; about 73% variable with a 10% price rise (Shawn) (call 2026-12-03)
+- Excluding labour, variable cost is nearer 50%, but Shawn says labour cannot realistically be excluded (call 2026-12-03)
+- Fixed costs about 21-22% of sales, assuming 10% year-over-year growth (call 2026-12-03)
+- Helium about 12% of sales this year, expected about 13%; up recently, another 10% rise scheduled for January, increases expected for three years (call 2026-12-03)
