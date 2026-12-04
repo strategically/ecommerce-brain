@@ -17,18 +17,63 @@ Owner: Sam · Status: proposed · Agreed: call 2026-11-20
 Why: 63 anonymous calls and 56 call-button clicks lost attribution.
 Context: [[brain/site/page-inventory]]
 Done when: Email gate live and firing Woopra identify
+Update (proposed, call 2026-11-27): approach changed to click-to-reveal phone number tracking, tying the click to landing-page UTMs without requiring an email at the click.
+Update (proposed, call 2026-12-04): collecting a phone number before the call-button event was raised again to identify anonymous profiles; to be assessed.
 
 ## T-003 · Build tracked shipping-status page for draft-order customers
 Owner: Sam · Status: proposed · Agreed: call 2026-11-20
 Why: Re-identify draft buyers via Zoho email links with wv_email.
 Context: [[brain/site/page-inventory]]
 Done when: Page live; submit triggers Woopra identify
+Update (proposed, call 2026-12-04): order-status page raised again as a way to identify anonymous profiles; Sam called it critical.
 
 ## T-004 · Match anonymous calls to Zoho CRM and prepare offline conversion upload
 Owner: Sam · Status: proposed · Agreed: call 2026-11-20
 Why: Draft orders are 63% of revenue with 2% click-ID coverage.
 Context: [[brain/advertising/account-state]]
 Done when: Matched sales list ready; upload to Google Ads needs Sam approval (see escalations)
+
+## T-006 · Correct accessory and product metafield data, then import with Matrixify
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Top priority; incorrect accessory data found after the patch discussion.
+Context: [[brain/catalogue/feed-state]]
+Done when: Corrected metafields imported and checked on the site
+
+## T-007 · Redesign and implement the product page with clearer specs and support information
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest approved trying the layout; about four hours; add gated resource idea.
+Context: [[brain/site/page-inventory]]
+Done when: New layout live
+
+## T-008 · Send Ernest a list of products needing accurate specifications
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Ernest will request supplier spec sheets.
+Context: [[brain/catalogue/feed-state]]
+Done when: List sent
+
+## T-009 · Speak with Ryan at Woopra about four open attribution questions
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Needed for the attribution build.
+Context: [[brain/site/page-inventory]]
+Done when: Answers recorded
+
+## T-014 · Build historical revenue and ad spend data set to test the PMax lag theory
+Owner: Sam · Status: proposed · Agreed: call 2026-12-04
+Why: The theory that cutting PMax reduced revenue about three months later is unproven.
+Context: [[brain/business/open-questions]]
+Done when: Data set assembled and compared
+
+## T-015 · Track weekly share of revenue with no attribution
+Owner: TBC · Status: proposed · Agreed: call 2026-12-04
+Why: Baseline to see whether tracking changes shrink the gap over about a month.
+Context: [[brain/business/open-questions]]
+Done when: Weekly figure being recorded
+
+## T-016 · Define a metric for Meta audience size and warm versus cold reach
+Owner: TBC · Status: proposed · Agreed: call 2026-12-04
+Why: Needed to see whether Meta spend is going to cold audiences.
+Context: [[brain/advertising/account-state]]
+Done when: Metric chosen and measurable
 
 ## Waiting on client
 
@@ -37,6 +82,30 @@ Owner: Ryan (Woopra) · Status: proposed · Agreed: call 2026-11-20
 Why: Needed for the tracking build.
 Context: [[brain/site/page-inventory]]
 Done when: Items received by Sam
+
+## T-010 · Ask supplier for specification sheets
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Needs Sam's product list.
+Context: [[brain/catalogue/feed-state]]
+Done when: Sheets received
+
+## T-011 · Export last month of live-chat conversations and compare chat counts and conversions
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Chat volume fell sharply.
+Context: [[brain/business/open-questions]]
+Done when: Export and counts received
+
+## T-012 · Forward the theme upgrade email
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Possible theme upgrade.
+Context: [[brain/site/page-inventory]]
+Done when: Email received
+
+## T-013 · Pass details of alleged copycat websites to Sam and Agora Data Driven
+Owner: Ernest (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: Raised on the call.
+Context: [[brain/business/open-questions]]
+Done when: Details received
 
 ## Done (last 30 days)
 

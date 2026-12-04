@@ -11,3 +11,6 @@ _Facts only, each with source and date._
 - Contacts: Faruq Ismail (VIP 360), Adam Nordin (VIP 360, acquiring), Ariya Jheeta (VIP 360, day-to-day content and research), James Hickson (BLK Group, sponsor), Elena Drakou (BLK Group, attended 2026-09-17) (calls 2026-09-17, 2026-10-27).
 - Strategically side: Sam Franklin, Estelle Nagel (copywriter) (call 2026-10-27).
 - Engagement: content and SEO, about 15 pieces a month proposed, 6 months with a 3-month review (call 2026-09-17). Signed scope not confirmed in calls.
+## Added from call 2026-12-02
+- Ariya Jheeta now covers marketing for VIP 360 and Xchange360 and helps with website updates; ICE Barcelona in mid-January is a LinkedIn focus (call 2026-12-02).
+- VIP 360 is the immediate marketing priority; Xchange360 outreach is paused (call 2026-12-02).

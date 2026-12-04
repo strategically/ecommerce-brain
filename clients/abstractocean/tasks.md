@@ -48,6 +48,30 @@ Why: Reconnect Friday 2026-11-27 to plan weekend activity.
 Context: [[brain/advertising/account-state]]
 Done when: Invite sent; weekend plan agreed
 
+## T-012 · Turn off extra $150 a day Meta sale spend
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Sale ended at midnight 2026-11-30.
+Context: [[brain/advertising/account-state]]
+Done when: Spend stopped and logged
+
+## T-013 · Scale Cybertruck shopping budget about $40 every two weeks toward $260
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Campaign at 5.55 ROAS; replaces the earlier "about $100" step (T-002).
+Context: [[brain/advertising/account-state]]
+Done when: Each step made and logged; ROAS checked before the next
+
+## T-014 · Trim weak Model 3 and Cybertruck campaigns
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Marginal or break-even weeks; aim to lift total account above 3.
+Context: [[brain/advertising/account-state]]
+Done when: Campaigns paused or reworked and logged
+
+## T-015 · Review growth plan and "magic 30" target with Pete
+Owner: Sam · Status: proposed · Agreed: call 2026-11-30
+Why: Next-step planning after the sale.
+Context: [[brain/business/targets]]
+Done when: Plan and target defined in writing
+
 ## Waiting on client
 
 ## T-005 · Update site and send remaining campaign email Saturday
@@ -73,6 +97,12 @@ Owner: Pete (client) · Status: proposed · Agreed: call 2026-11-23
 Why: Email Thursday evening or Friday, non-opener follow-up Fri-Sat; possible 25% single-SKU armor offer to Cybertruck owners.
 Context: [[brain/site/page-inventory]]
 Done when: Emails sent; armor promo decision made
+
+## T-016 · Evaluate viability of requested Rivian armor areas
+Owner: Pete (client) · Status: waiting-on-client · Agreed: call 2026-11-30
+Why: Customers asked for other armor areas.
+Context: [[brain/catalogue/feed-state]]
+Done when: Pete reports which areas are viable
 
 ## Done (last 30 days)
 
