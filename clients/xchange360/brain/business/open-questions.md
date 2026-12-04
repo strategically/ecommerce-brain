@@ -8,3 +8,5 @@
 - Client currency for budgets and revenue is not stated on the calls (call register: TBC).
 - Retainer and AI budget (CFO sets): not stated on calls.
 - 2026-06-22 call (Sam, James Hickson, Matthias Georgiou) failed to record; its content is unknown.
+- Trading volumes quoted on 2026-12-03 (5 to 15 trades a day, average about 200, occasional 2 to 3 million) have no currency or unit (call 2026-12-03).
+- Who owns Xchange360 marketing and outreach after James (call 2026-11-27).

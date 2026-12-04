@@ -27,6 +27,7 @@ Done when: email sent.
 ## T-004 · Build Google Ads campaigns once admin access is granted
 Owner: Sam · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Canada is the first market; estimated about a day to build.
+Update (proposed, call 2026-11-27): Canada campaign paused until about Q1 2027 pending licensing and management; consider holding or dropping.
 Context: [[brain/advertising/account-state]]
 Done when: ad sets built in the new account.
 
@@ -36,11 +37,30 @@ Why: Landing page is the destination for the ads.
 Context: [[calls/2026-10-22-4oekeq]]
 Done when: feedback sent to Matthias.
 
+## T-015 · Set up acceptance index and data on a hosting URL; hand over access
+Owner: Sam · Status: proposed · Agreed: call 2026-12-03
+Why: Needed to publish a reviewable index without moving data back and forth.
+Context: [[calls/2026-12-03]]
+Done when: Index live on a hosting URL; Matthias has access
+
+## T-016 · Email Matthias the acceptance-index implementation artifact
+Owner: Sam · Status: proposed · Agreed: call 2026-11-27
+Why: Matthias asked for what his tooling must do to refresh the data.
+Context: [[calls/2026-11-27]]
+Done when: Email sent to the BLK Tech address
+
+## T-017 · Send materials for the VIP 360 team
+Owner: Sam · Status: proposed · Agreed: call 2026-12-03
+Why: Matthias said next steps with VIP depend on them.
+Context: [[calls/2026-12-03]]
+Done when: Materials sent
+
 ## Waiting on client
 
 ## T-006 · Add payment card and billing to Google Ads, grant Sam admin access
 Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-10-22
 Why: Ads cannot run without billing.
+Update (proposed, call 2026-11-27): Canada campaign paused until about Q1 2027, so this is on hold.
 Context: [[brain/advertising/account-state]]
 Done when: admin access granted.
 
@@ -67,6 +87,30 @@ Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-09-24
 Why: Europe content and Index inclusion depend on it.
 Context: [[brain/business/open-questions]]
 Done when: timeline confirmed.
+
+## T-018 · Complete outstanding index changes and prepare for publication
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-12-03
+Why: Edits Matthias still owes before the index can be published.
+Context: [[calls/2026-12-03]]
+Done when: Changes done
+
+## T-019 · Share finished index with management to assess launch options
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-12-03
+Why: Index has no launch approval since James left.
+Context: [[calls/2026-12-03]]
+Done when: Management decision received
+
+## T-020 · Review month-five content spreadsheet and give feedback
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: New articles plus six refreshes.
+Context: [[brain/site/content-plan]]
+Done when: Feedback received
+
+## T-021 · Settle Xchange360 marketing ownership and Aria's role
+Owner: Matthias (client) · Status: waiting-on-client · Agreed: call 2026-11-27
+Why: James has left.
+Context: [[brain/business/open-questions]]
+Done when: Owner named
 
 ## Done (last 30 days)
 
