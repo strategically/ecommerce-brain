@@ -39,3 +39,4 @@ One line per Fyxer recording the extractor has handled: `<recording id> | <clien
 096da716-1af9-4b9b-87f6-2662b6e0f0bc:026p632uhea6co9tj9frdqv0cj | xchange360 | 2026-12-03
 096da716-1af9-4b9b-87f6-2662b6e0f0bc:a8or5sasasvu9juqd7p0v7dgkd_20261204T003000Z | lifepo4oz | 2026-12-04
 096da716-1af9-4b9b-87f6-2662b6e0f0bc:1ekocckv0bdlqojufmene0vfsc_20261204T010000Z | lifepo4oz | 2026-12-04
+096da716-1af9-4b9b-87f6-2662b6e0f0bc:qq5npes2see426ljg66bag1n4s_20261203T170000Z | lemonlabels | 2026-12-04
