@@ -4,3 +4,8 @@
 - Add thermal-transfer ribbon imagery for ribbon-required products (call 2026-11-20)
 - Manufacturer-logo pages leading to brand, printer, size, product; add-to-basket modal for quantities and box discounts (call 2026-11-20)
 - 14 printer pages need photos from Trevor via WhatsApp (call 2026-11-20)
+- Agreed navigation: Roll Labels, Sheet Labels, Printed Labels (includes packaging labels), Ribbons, Printers and Spares (call 2026-12-04)
+- Printers and Spares is a holding page linking to contact, to be expanded later (call 2026-12-04)
+- Business Account application to be a prominent button, duplicate header link removed; free UK delivery over GBP 50 prioritised; phone-reveal clicks to be tracked (call 2026-12-04)
+- Printer finder guides by brand and model; printer-specific ribbon recommendations deferred until after core launch (call 2026-12-04)
+- Product pages and cards: colour swatches, more visible Add to Basket, selectable quantity-discount tiers, price-ascending sort, labels per roll, premium/waterproof badge on direct thermal polypropylene (call 2026-12-04)

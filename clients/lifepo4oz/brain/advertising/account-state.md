@@ -36,3 +36,8 @@ _As of the latest call (2026-11-11). Qualitative only; numbers are in the databa
 - Woopra 90-day first-touch: direct 54%, Google CPC 26%, organic 19%, Meta 1%; 120-day vs 30-day window added only about $3,000 (call 2026-11-20)
 - Google Ads offline uploads include 28 paid drafts; campaign 1581 shows 1.54x ROAS, possibly understated (call 2026-11-20)
 - Google optimises on flat lead values, understating sales performance (call 2026-11-20)
+## Added from call 2026-12-04 (weekly)
+- Meta warm audiences include a 180-day website audience and a 30-day lead-form audience (call 2026-12-04, weekly)
+- Meta budget split about 60% warm (remarketing), 40% cold (interest-based) (call 2026-12-04, weekly)
+- Meta shows audience size only as an estimated range, with no history (call 2026-12-04, weekly)
+- PMax conversion value data is heavily over-counted and conflicts with Woopra, per Sam (call 2026-12-04, weekly)
