@@ -27,3 +27,8 @@ _Targets, thresholds and validation rules set on calls. Period performance figur
 ## Content and site targets
 - Collection links point to at least two or three different collections each (call 2026-05-21).
 - Collection title length limit and truncation rule not confirmed (see open-questions).
+
+## Set on 2026-12-03
+- ROAS floor of 7 for city performance (Sam); see open-questions for the conflict with a 4x break-even (call 2026-12-03)
+- Aim to sit consistently above ROAS 8 through site improvements before further campaign changes (Sam) (call 2026-12-03)
+- Find more Toronto revenue without raising ad spend (Sam, agreed by Shawn) (call 2026-12-03)

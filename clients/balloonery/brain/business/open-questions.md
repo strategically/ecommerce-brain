@@ -57,3 +57,11 @@ _To confirm with the client. Conflicting, garbled or currency-less figures are l
 
 ## Source data quirks
 - Fyxer id timestamps are 1 to 2 days later than the note date for 2026-08-12, 2026-08-25 and 2026-10-07; note dates are used here.
+
+## Added 2026-12-03
+- Break-even ROAS: a 4x break-even on about 25% margin was stated, against a 7 floor on the same call and "likely 7-9" on 2026-11-19; whether 4x applies to Toronto, the US or both is unclear (call 2026-12-03)
+- Toronto capacity "175 a month" before more hires, vehicles or space: currency not stated (call 2026-12-03)
+- Paid greeting cards "$7 and $9": currency not stated; uptake given as roughly 10% from memory (call 2026-12-03)
+- Affordable acquisition cost within the margin: Sam floated roughly 6-8% of sales, not agreed (call 2026-12-03)
+- Filter logic owner and timing (call 2026-12-03)
+- Whether to charge for the gift note, or test it (call 2026-12-03)

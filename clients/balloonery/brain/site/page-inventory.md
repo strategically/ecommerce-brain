@@ -34,3 +34,10 @@ _Facts from calls only. Traffic and conversion numbers live in the database._
 - Anniversary email: social links removed, unsubscribe at the top, single call-to-action to a custom collection page (call 2026-10-22). Upsells in confirmation and delivery emails; standalone confirmation calendar planned (call 2026-09-24).
 - Review request sent after delivery; review platform (Judge.me suggested) to be set up (call 2026-11-05).
 - Lead form and call tracking: contact form to be put up and lead form submissions attributed (call 2026-08-12).
+
+## Changes agreed or requested 2026-12-03
+- Location sub-pages: Toronto and GTA sub-locations; Chicago, Chicagoland, Northwest Indiana; New York boroughs and New Jersey; not needed for Houston (call 2026-12-03)
+- Collection filters from metafields, not tags; filtered sets become their own indexable static collections; no redundant sub-filters on small collections (call 2026-12-03)
+- Collection cards: portrait images, four per row, header and subheader, no cents in prices (call 2026-12-03)
+- Product page: price and buy button higher and more visible on mobile; more social proof and close-up images (call 2026-12-03)
+- Post-purchase one-click upsell, confirmation-email upsell and event reminders are in place (call 2026-12-03)

@@ -47,3 +47,10 @@ _Facts only, each with source and date. Calls cover 2025-12-09 to 2026-11-19 (22
 ## Engagement terms (Strategically)
 - Proposal 2 chosen on 2025-12-09; work outside Upwork at the agreed price; engagement re-evaluated after three months (call 2025-12-09). Initial work order: attribute identification, storefront structure build, then catalogue attribute extraction (call 2025-12-09). The price figure has no stated currency (see open-questions).
 - From 2026-09-10 the fee is at 50% of the current rate for a 60-day grace period with service level unchanged; the standard rate resumes automatically after 60 days; if Balloonery cannot resume it the engagement may end (call 2026-09-10).
+
+## Added 2026-12-03
+- Mobile is 75% of orders (Shawn) (call 2026-12-03)
+- About 50,000 customers (Shawn) (call 2026-12-03)
+- Late November to about 10 December is the second-biggest seasonal bump after late April to June; January is very quiet (call 2026-12-03)
+- Gift message: a free card or paid greeting cards, handwritten at present (call 2026-12-03)
+- Shawn's priorities: collection refresh with less helium-heavy product, product imagery, partner-branded subscription product (MVP by end of January), internal and customer service tooling (call 2026-12-03)

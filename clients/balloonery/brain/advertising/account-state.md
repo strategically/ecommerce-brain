@@ -34,3 +34,7 @@ _As of the latest call (2026-11-19). Qualitative only; numbers are in the databa
 - Call tracking options: dedicated tracking number and Google Business listing phone clicks, which can be tracked (call 2026-10-07). Lead form tracking to be built for Houston (call 2026-08-12).
 - Draft-order mapping spreadsheet shared; Sam to verify Google Ads attribution for draft orders (call 2026-10-22).
 - Googlebot received 404s on US product URLs, lowering landing-page quality for PMax and Shopping (call 2026-03-26); cause not confirmed (see open-questions).
+
+## Update 2026-12-03
+- Campaigns left as they are while site conversion work is done (call 2026-12-03)
+- Social retargeting agreed: about 30-day anniversary-repurchase audience and 7 to 14 days for non-converting visitors, at about seven views over seven days; not yet set up (call 2026-12-03)
