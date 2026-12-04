@@ -62,6 +62,7 @@ Owner: Sam · Status: proposed · Agreed: call 2026-12-04
 Why: The theory that cutting PMax reduced revenue about three months later is unproven.
 Context: [[brain/business/open-questions]]
 Done when: Data set assembled and compared
+Update (proposed, call 2026-12-04 weekly): extend the data set back to 1 January 2025, include PMax spend, and send it to the client as a document.
 
 ## T-015 · Track weekly share of revenue with no attribution
 Owner: TBC · Status: proposed · Agreed: call 2026-12-04
@@ -74,6 +75,31 @@ Owner: TBC · Status: proposed · Agreed: call 2026-12-04
 Why: Needed to see whether Meta spend is going to cold audiences.
 Context: [[brain/advertising/account-state]]
 Done when: Metric chosen and measurable
+Update (proposed, call 2026-12-04 weekly): Sam proposed the Meta team record the audience size estimate weekly; Meta gives only a range and no history.
+
+## T-017 · Write up the marketing mix and budget reallocation proposal and share it
+Owner: Sam · Status: proposed · Agreed: call 2026-12-04
+Why: The client and Meta team are to agree or disagree before the split is set.
+Context: [[brain/advertising/account-state]]
+Done when: Document shared and a split agreed or rejected
+
+## T-018 · Move budget into PMax and review paused campaigns to turn back on
+Owner: Sam · Status: proposed · Agreed: call 2026-12-04
+Why: Test of the theory that PMax builds the audience; needs the split decided first.
+Context: [[brain/advertising/account-state]]
+Done when: Sam has applied the chosen PMax and Search changes
+
+## T-019 · Report week-by-week cost per lead, warm audience separately
+Owner: Meta team (Ian) · Status: proposed · Agreed: call 2026-12-04
+Why: A rising warm cost per lead would support the shrinking-audience theory.
+Context: [[brain/advertising/account-state]]
+Done when: Report received
+
+## T-020 · Review warm-audience ad frequency and window settings
+Owner: Meta team (Ian) · Status: proposed · Agreed: call 2026-12-04
+Why: Sam thinks warm audiences see ads too rarely; the Meta team disagrees.
+Context: [[brain/advertising/account-state]]
+Done when: Frequency target and windows agreed
 
 ## Waiting on client
 
