@@ -18,12 +18,14 @@ Why: 63 anonymous calls and 56 call-button clicks lost attribution.
 Context: [[brain/site/page-inventory]]
 Done when: Email gate live and firing Woopra identify
 Update (proposed, call 2026-11-27): approach changed to click-to-reveal phone number tracking, tying the click to landing-page UTMs without requiring an email at the click.
+Update (proposed, call 2026-12-04): collecting a phone number before the call-button event was raised again to identify anonymous profiles; to be assessed.
 
 ## T-003 · Build tracked shipping-status page for draft-order customers
 Owner: Sam · Status: proposed · Agreed: call 2026-11-20
 Why: Re-identify draft buyers via Zoho email links with wv_email.
 Context: [[brain/site/page-inventory]]
 Done when: Page live; submit triggers Woopra identify
+Update (proposed, call 2026-12-04): order-status page raised again as a way to identify anonymous profiles; Sam called it critical.
 
 ## T-004 · Match anonymous calls to Zoho CRM and prepare offline conversion upload
 Owner: Sam · Status: proposed · Agreed: call 2026-11-20
@@ -54,6 +56,24 @@ Owner: Sam · Status: proposed · Agreed: call 2026-11-27
 Why: Needed for the attribution build.
 Context: [[brain/site/page-inventory]]
 Done when: Answers recorded
+
+## T-014 · Build historical revenue and ad spend data set to test the PMax lag theory
+Owner: Sam · Status: proposed · Agreed: call 2026-12-04
+Why: The theory that cutting PMax reduced revenue about three months later is unproven.
+Context: [[brain/business/open-questions]]
+Done when: Data set assembled and compared
+
+## T-015 · Track weekly share of revenue with no attribution
+Owner: TBC · Status: proposed · Agreed: call 2026-12-04
+Why: Baseline to see whether tracking changes shrink the gap over about a month.
+Context: [[brain/business/open-questions]]
+Done when: Weekly figure being recorded
+
+## T-016 · Define a metric for Meta audience size and warm versus cold reach
+Owner: TBC · Status: proposed · Agreed: call 2026-12-04
+Why: Needed to see whether Meta spend is going to cold audiences.
+Context: [[brain/advertising/account-state]]
+Done when: Metric chosen and measurable
 
 ## Waiting on client
 

@@ -55,3 +55,4 @@ _To confirm with the client. Conflicting or garbled figures are listed with the 
 ## Added from call 2026-11-27
 - Cost and order count of the Black Friday stacked discount (25% on 25%) (call 2026-11-27).
 - Whether the live-chat fall is real demand or the AI chat setup (call 2026-11-27).
+- Unproven: did cutting PMax shrink Meta's qualified audience and reduce $1,000 to $8,000 orders after about three months? Other candidate causes: market, campaign changes, weather, stock. (call 2026-12-04)

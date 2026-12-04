@@ -26,3 +26,4 @@ _Facts from calls only. Page-level traffic numbers live in the database._
 ## Added from call 2026-11-20
 - Calculator-led traffic tested in prior 12 months reduced conversions; keep personal service central (call 2026-11-20)
 - Planned: click-to-call email capture with Woopra identify; tracked shipping-status page for draft-order customers (call 2026-11-20)
+- Meta lead-ad leads go to the CRM and into Woopra as a new profile that may not link to earlier website visits (call 2026-12-04)
